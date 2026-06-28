@@ -1,0 +1,6060 @@
+---
+title: "Mtwara Seascape Strategic Management Framework"
+subtitle: "A Collaborative Governance Blueprint for Biodiversity & Sustainable Blue Economy"
+author: 
+    - Joseph Perfect Mrema
+    - Masumbuko Semba
+    - Benjamini Mpinga
+
+institution: "International Union for Conservation of Nature (IUCN) ESARO"
+date: "30 June 2026"
+format:
+  revealjs:
+    theme: [default, custom.scss]
+    logo: IUCN_logo.png
+    footer: "Mtwara Seascape Multi-Stakeholder Forum (M-SSF)"
+    slide-number: true
+    show-slide-number: all
+    preview-links: auto
+    self-contained: true
+    transition: slide
+    background-transition: fade
+    width: 1280
+    height: 720
+    scrollable: true
+---
+
+# Agenda {background-image="images/_JAY1835.JPG" background-repeat="no-repeat" background-opacity="0.1"}
+
+```{=html}
+<div class="agenda-explorer">
+  <div class="agenda-left">
+    <div class="agenda-card active" data-sec="context">
+      <div class="agenda-num">01</div>
+      <div class="agenda-info">
+        <h3>Context & Policies</h3>
+        <p>Scope, legal frameworks, and challenges.</p>
+      </div>
+      <div class="agenda-details-data" style="display:none;">
+        <div class="agenda-title-row">
+          <span class="agenda-detail-icon">🌍</span>
+          <h4>Seascape Context & Policies</h4>
+        </div>
+        <p class="agenda-desc">Mapping the boundaries, institutional linkages, and current coordination challenges of the southern marine corridor.</p>
+        <div class="agenda-topics">
+          <strong>Key Sub-topics Covered:</strong>
+          <ul>
+            <li>Mtwara Seascape boundary scope ($1,570.84\text{ km}^2$)</li>
+            <li>Institutional policy linkages (National Blue Economy, MPRU Act)</li>
+            <li>Systemic governance gaps and co-management challenges</li>
+          </ul>
+        </div>
+        <a class="agenda-link-btn" href="#/context">Navigate to Section</a>
+      </div>
+    </div>
+
+    <div class="agenda-card" data-sec="assets">
+      <div class="agenda-num">02</div>
+      <div class="agenda-info">
+        <h3>Seascape Assets</h3>
+        <p>Ecology, fisheries, and transboundary bounds.</p>
+      </div>
+      <div class="agenda-details-data" style="display:none;">
+        <div class="agenda-title-row">
+          <span class="agenda-detail-icon">🐠</span>
+          <h4>Ecological Assets & Habitats</h4>
+        </div>
+        <p class="agenda-desc">Detailing the distribution of benthic habitats, priority fish stocks, and migratory marine megafauna.</p>
+        <div class="agenda-topics">
+          <strong>Key Sub-topics Covered:</strong>
+          <ul>
+            <li>Benthic habitats mapping (mangroves, coral reefs, seagrass)</li>
+            <li>Priority fisheries resilience thresholds ($B_{\text{threshold}} = 2$)</li>
+            <li>Megafauna hotspots and Ruvuma transboundary patrol issues</li>
+          </ul>
+        </div>
+        <a class="agenda-link-btn" href="#/seascape-assets">Navigate to Section</a>
+      </div>
+    </div>
+
+    <div class="agenda-card" data-sec="stakeholders">
+      <div class="agenda-num">03</div>
+      <div class="agenda-info">
+        <h3>Stakeholder Analysis</h3>
+        <p>MCDA methodology, tiers, and influence.</p>
+      </div>
+      <div class="agenda-details-data" style="display:none;">
+        <div class="agenda-title-row">
+          <span class="agenda-detail-icon">👥</span>
+          <h4>Stakeholder Mapping & Influence</h4>
+        </div>
+        <p class="agenda-desc">Analyzing stakeholder influence scores and positioning using Multi-Criteria Decision Analysis.</p>
+        <div class="agenda-topics">
+          <strong>Key Sub-topics Covered:</strong>
+          <ul>
+            <li>Weighted parameter scoring (LM, LL, RC, OC, RI)</li>
+            <li>MCDA classification table of 69 stakeholders</li>
+            <li>4 operational tiers and power-influence scatter mapping</li>
+          </ul>
+        </div>
+        <a class="agenda-link-btn" href="#/stakeholder-mapping-analysis">Navigate to Section</a>
+      </div>
+    </div>
+
+    <div class="agenda-card" data-sec="strategy">
+      <div class="agenda-num">04</div>
+      <div class="agenda-info">
+        <h3>Strategic Framework</h3>
+        <p>Governance pillars, simulators, and actions.</p>
+      </div>
+      <div class="agenda-details-data" style="display:none;">
+        <div class="agenda-title-row">
+          <span class="agenda-detail-icon">🏛️</span>
+          <h4>Strategic Management Framework</h4>
+        </div>
+        <p class="agenda-desc">The actionable roadmap for the seascape's long-term sustainability and financing transition.</p>
+        <div class="agenda-topics">
+          <strong>Key Sub-topics Covered:</strong>
+          <ul>
+            <li>Pillar I (Governance), II (Financing), and III (KPI Action Program)</li>
+            <li>Three-phase transition simulator to local self-funding</li>
+            <li>Strategic summary roadmap & immediate actions</li>
+          </ul>
+        </div>
+        <a class="agenda-link-btn" href="#/strategic-framework">Navigate to Section</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="agenda-right">
+    <div class="agenda-detail-panel" id="agenda-details-view">
+      <!-- Dynamically updated -->
+    </div>
+  </div>
+</div>
+
+<style>
+.agenda-explorer {
+  display: flex;
+  gap: 20px;
+  height: 480px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.agenda-left {
+  flex: 1.1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+.agenda-left::-webkit-scrollbar {
+  width: 6px;
+}
+.agenda-left::-webkit-scrollbar-track {
+  background: transparent;
+}
+.agenda-left::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 20px;
+}
+
+.agenda-card {
+  display: flex;
+  gap: 14px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-sizing: border-box;
+  align-items: center;
+}
+
+.agenda-card:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  transform: translateX(2px);
+}
+
+.agenda-card.active {
+  background: #f0f7f9;
+  border-color: #004763;
+  border-left: 4px solid #004763;
+  padding-left: 13px;
+}
+
+.agenda-num {
+  font-size: 1.25em;
+  font-weight: 800;
+  color: #0f766e;
+  opacity: 0.85;
+  line-height: 1;
+}
+
+.agenda-info h3 {
+  font-size: 0.65em !important;
+  font-weight: 700;
+  color: #004763;
+  margin: 0 0 4px 0 !important;
+  line-height: 1.2;
+}
+
+.agenda-info p {
+  font-size: 0.52em !important;
+  color: #475569;
+  margin: 0 !important;
+  line-height: 1.3 !important;
+}
+
+.agenda-right {
+  flex: 0.9;
+  height: 100%;
+}
+
+.agenda-detail-panel {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 20px;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 4px 12px rgba(0,71,99,0.03);
+}
+
+.agenda-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+}
+
+.agenda-detail-icon {
+  font-size: 1.3em;
+  line-height: 1;
+}
+
+.agenda-title-row h4 {
+  font-size: 0.75em !important;
+  font-weight: 800 !important;
+  color: #004763 !important;
+  margin: 0 !important;
+}
+
+.agenda-desc {
+  font-size: 0.58em !important;
+  color: #475569;
+  line-height: 1.4;
+  margin: 0 0 10px 0 !important;
+}
+
+.agenda-topics {
+  flex-grow: 1;
+}
+
+.agenda-topics strong {
+  font-size: 0.52em !important;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #0f766e;
+  letter-spacing: 0.05em;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.agenda-topics ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.agenda-topics li {
+  font-size: 0.52em !important;
+  color: #334155;
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+
+.agenda-link-btn {
+  display: inline-block;
+  background-color: #004763;
+  color: #ffffff !important;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.55em !important;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+  align-self: flex-start;
+  transition: background-color 0.2s;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.agenda-link-btn:hover {
+  background-color: #0f766e;
+}
+
+/* Print compatibility */
+@media print, .print-pdf {
+  .agenda-explorer {
+    display: block !important;
+    height: auto !important;
+  }
+  .agenda-left {
+    display: block !important;
+    overflow: visible !important;
+  }
+  .agenda-card {
+    margin-bottom: 12px !important;
+    page-break-inside: avoid;
+  }
+  .agenda-details-data {
+    display: block !important;
+    margin-top: 10px !important;
+    border-top: 1px dashed #cbd5e1 !important;
+    padding-top: 10px !important;
+  }
+  .agenda-right {
+    display: none !important;
+  }
+}
+</style>
+
+<script>
+(function() {
+  function initAgendaExplorer() {
+    const explorer = document.querySelector('.agenda-explorer');
+    if (!explorer) return;
+
+    const cards = explorer.querySelectorAll('.agenda-card');
+    const detailsView = explorer.querySelector('#agenda-details-view');
+
+    function selectCard(card) {
+      cards.forEach(c => c.classList.remove('active'));
+      card.classList.add('active');
+
+      const detailsHtml = card.querySelector('.agenda-details-data').innerHTML;
+      detailsView.innerHTML = detailsHtml;
+
+      // Make navigation links functional in RevealJS
+      const navBtn = detailsView.querySelector('.agenda-link-btn');
+      if (navBtn) {
+        navBtn.addEventListener('click', (e) => {
+          const href = navBtn.getAttribute('href');
+          if (href && href.startsWith('#') && window.Reveal) {
+            e.preventDefault();
+            const slideId = href.substring(2); // remove '#/'
+            const targetSlide = document.querySelector('section[id="' + slideId + '"]') || 
+                               document.querySelector('section[data-state="' + slideId + '"]');
+            if (targetSlide) {
+              window.Reveal.slide(targetSlide.getAttribute('data-index-h') || 0);
+            } else {
+              window.location.hash = href;
+            }
+          }
+        });
+      }
+    }
+
+    cards.forEach(card => {
+      card.addEventListener('click', () => {
+        selectCard(card);
+      });
+    });
+
+    // Initial select
+    if (cards.length > 0) {
+      selectCard(cards[0]);
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initAgendaExplorer);
+  } else {
+    initAgendaExplorer();
+  }
+})();
+</script>
+```
+
+# CONTEXT {background-image="images/IMG_2817.JPG" background-repeat="no-repeat" background-opacity="0.3"}
+
+## Scope of the Mtwara Seascape
+
+```{=html}
+<div class="scope-explorer">
+  <div class="scope-list">
+    
+    <div class="scope-item active" data-scope="geographic">
+      <div class="scope-icon">🌍</div>
+      <div class="scope-info">
+        <h3>Geographic Extent</h3>
+        <p>Spatial coverage, limits, and regional borders of the seascape corridor.</p>
+      </div>
+      <div class="scope-details-data" style="display:none;">
+        <div class="scp-section">
+          <strong>Geographic Range:</strong>
+          <p>Extends from Litokoto village (Ruvuma River estuary at the Mozambique border) in the south to Mgao village (Mtwara District) in the north.</p>
+        </div>
+        <div class="scp-section" style="margin-top: 10px;">
+          <strong>Total Mapped Area:</strong>
+          <p class="scp-highlight-val">1,570.84 km²</p>
+          <p>Includes coastal villages, intertidal flats, marine park channels, and outer deep-sea buffers.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="scope-item" data-scope="bounds">
+      <div class="scope-icon">📍</div>
+      <div class="scope-info">
+        <h3>Bounding Coordinates</h3>
+        <p>Exact spatial limits defining the regional seascape boundary.</p>
+      </div>
+      <div class="scope-details-data" style="display:none;">
+        <div class="scp-section">
+          <strong>Spatial Bounding Coordinates:</strong>
+          <div class="coordinate-box-visual">
+            <div class="coord-val coord-north"><strong>North:</strong> 10.04389° S</div>
+            <div class="coord-middle-row">
+              <div class="coord-val coord-west"><strong>West:</strong> 39.97579° E</div>
+              <div class="coord-center-box">Mtwara Bounding Box</div>
+              <div class="coord-val coord-east"><strong>East:</strong> 40.50634° E</div>
+            </div>
+            <div class="coord-val coord-south"><strong>South:</strong> 10.55422° S</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scope-item" data-scope="conservation">
+      <div class="scope-icon">🐠</div>
+      <div class="scope-info">
+        <h3>Key Conservation Assets</h3>
+        <p>High-value benthic habitats and marine parks protecting biodiversity.</p>
+      </div>
+      <div class="scope-details-data" style="display:none;">
+        <div class="scp-section">
+          <strong>Mnazi Bay-Ruvuma Estuary Marine Park (MBREMP):</strong>
+          <p>Tanzania's second marine park, established in 2000 to conserve reefs, mangroves, and nesting sites.</p>
+        </div>
+        <div class="scp-section" style="margin-top: 8px;">
+          <strong>Critical Biological Habitats:</strong>
+          <ul>
+            <li><strong>Mangrove Estuaries</strong>: 98.98 km² of dense carbon sinks</li>
+            <li><strong>Thermal Reef Refugia</strong>: 45.40 km² resilient coral structures</li>
+            <li><strong>Seagrass Nursery Grounds</strong>: 41.63 km² turtle grazing beds</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="scope-item" data-scope="economic">
+      <div class="scope-icon">⚓</div>
+      <div class="scope-info">
+        <h3>Key Economic Assets</h3>
+        <p>Strategic shipping ports, aquaculture, and energy reserves.</p>
+      </div>
+      <div class="scope-details-data" style="display:none;">
+        <div class="scp-section">
+          <strong>Deep-Water Infrastructure & Shipping:</strong>
+          <p>Mtwara Port serves as the primary shipping and export gateway for southern Tanzania and inland neighboring countries.</p>
+        </div>
+        <div class="scp-section" style="margin-top: 8px;">
+          <strong>Energy & Blue Economy Capital:</strong>
+          <ul>
+            <li><strong>Natural Gas Fields</strong>: Exploration and extraction sites in Mnazi Bay</li>
+            <li><strong>Seaweed & Mariculture</strong>: Expanding local seaweed farming</li>
+            <li><strong>Artisanal Fisheries Corridor</strong>: Supports over 44 landing sites</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="scope-visual">
+    <div class="visual-default" id="scope-default-view">
+      <img src="../map_mtwara_seascape habitats.png" alt="Mtwara Seascape boundary and habitats">
+      <div class="visual-caption">Mtwara Seascape Boundary Spatial Mapping</div>
+    </div>
+    <div class="visual-detail" id="scope-detail-view" style="display: none;">
+      <h4 id="detail-scp-title">Details</h4>
+      <div id="detail-scp-content"></div>
+      <button class="back-to-img-btn" id="btn-back-to-scope-img">View Map</button>
+    </div>
+  </div>
+</div>
+
+<div class="scope-intersection-box">
+  <strong>Social-Ecological Intersection:</strong> A high-priority conservation landscape that serves simultaneously as a critical national economic corridor, requiring integrated, systemic governance.
+</div>
+
+<style>
+.scope-explorer {
+  display: flex;
+  gap: 20px;
+  height: 400px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.scope-list {
+  flex: 1.1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+.scope-list::-webkit-scrollbar {
+  width: 6px;
+}
+.scope-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scope-list::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 20px;
+}
+
+.scope-item {
+  display: flex;
+  gap: 12px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-sizing: border-box;
+  align-items: center;
+}
+
+.scope-item:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  transform: translateX(2px);
+}
+
+.scope-item.active {
+  background: #f0f7f9;
+  border-color: #004763;
+  border-left: 4px solid #004763;
+  padding-left: 9px;
+}
+
+.scope-icon {
+  font-size: 1.1em;
+  opacity: 0.9;
+  line-height: 1;
+}
+
+.scope-info h3 {
+  font-size: 0.65em !important;
+  font-weight: 700;
+  color: #004763;
+  margin: 0 0 4px 0 !important;
+  line-height: 1.2;
+}
+
+.scope-info p {
+  font-size: 0.55em !important;
+  color: #475569;
+  margin: 0 !important;
+  line-height: 1.3 !important;
+}
+
+.scope-visual {
+  flex: 0.9;
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #cbd5e1;
+  height: 100%;
+  background: #f8fafc;
+  box-shadow: 0 4px 12px rgba(0,71,99,0.04);
+}
+
+.scope-visual .visual-default {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.scope-visual .visual-default img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #ffffff;
+  display: block;
+}
+
+.scope-visual .visual-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 71, 99, 0.85);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  color: #ffffff;
+  font-size: 0.52em;
+  padding: 6px 12px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.scope-visual .visual-detail {
+  padding: 16px;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#detail-scp-title {
+  font-size: 0.7em !important;
+  font-weight: 700 !important;
+  color: #004763 !important;
+  border-bottom: 2px solid #0f766e;
+  padding-bottom: 8px;
+  margin: 0 0 10px 0 !important;
+}
+
+#detail-scp-content {
+  font-size: 0.6em !important;
+  color: #334155;
+  line-height: 1.35;
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+#detail-scp-content strong {
+  font-size: 0.95em !important;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #0f766e;
+  letter-spacing: 0.05em;
+  margin-bottom: 3px;
+  display: block;
+}
+
+#detail-scp-content p {
+  margin: 0 0 10px 0 !important;
+}
+
+#detail-scp-content ul {
+  margin: 4px 0 0 0;
+  padding-left: 18px;
+}
+
+#detail-scp-content li {
+  margin-bottom: 3px;
+}
+
+.scp-highlight-val {
+  font-size: 1.25em !important;
+  font-weight: 800;
+  color: #004763;
+  margin-bottom: 6px !important;
+}
+
+/* Coordinate Visual Box styling */
+.coordinate-box-visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+  padding: 12px;
+  background: #ffffff;
+  margin-top: 8px;
+}
+
+.coord-val {
+  font-size: 0.95em !important;
+  font-family: monospace;
+  color: #1e293b;
+}
+
+.coord-middle-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.coord-center-box {
+  border: 1px solid #cbd5e1;
+  background: #f1f5f9;
+  border-radius: 4px;
+  padding: 6px 10px;
+  font-size: 0.85em !important;
+  font-weight: 600;
+  color: #475569;
+  text-align: center;
+  flex-grow: 1;
+}
+
+.scope-intersection-box {
+  margin-top: 12px;
+  padding: 8px 14px;
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-left: 4px solid #0f766e;
+  border-radius: 6px;
+  font-size: 0.55em !important;
+  color: #334155;
+  line-height: 1.35;
+}
+
+.scope-intersection-box strong {
+  color: #004763;
+}
+
+/* Print Compatibility */
+@media print, .print-pdf {
+  .scope-explorer {
+    display: block !important;
+    height: auto !important;
+  }
+  .scope-list {
+    display: block !important;
+    overflow: visible !important;
+  }
+  .scope-item {
+    margin-bottom: 12px !important;
+    page-break-inside: avoid;
+  }
+  .scope-details-data {
+    display: block !important;
+    margin-top: 10px !important;
+    border-top: 1px dashed #cbd5e1 !important;
+    padding-top: 10px !important;
+  }
+  .scope-visual {
+    display: none !important;
+  }
+}
+</style>
+
+<script>
+(function() {
+  function initScopeExplorer() {
+    const explorer = document.querySelector('.scope-explorer');
+    if (!explorer) return;
+    
+    const items = explorer.querySelectorAll('.scope-item');
+    const defaultView = explorer.querySelector('#scope-default-view');
+    const detailView = explorer.querySelector('#scope-detail-view');
+    const detailTitle = explorer.querySelector('#detail-scp-title');
+    const detailContent = explorer.querySelector('#detail-scp-content');
+    const backBtn = explorer.querySelector('#btn-back-to-scope-img');
+    
+    function showDetail(item) {
+      items.forEach(i => i.classList.remove('active'));
+      item.classList.add('active');
+      
+      const title = item.querySelector('h3').textContent;
+      const detailsHtml = item.querySelector('.scope-details-data').innerHTML;
+      
+      detailTitle.textContent = title;
+      detailContent.innerHTML = detailsHtml;
+      
+      defaultView.style.display = 'none';
+      detailView.style.display = 'flex';
+    }
+    
+    items.forEach(item => {
+      item.addEventListener('click', () => {
+        showDetail(item);
+      });
+    });
+    
+    if (backBtn) {
+      backBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        items.forEach(i => i.classList.remove('active'));
+        detailView.style.display = 'none';
+        defaultView.style.display = 'block';
+      });
+    }
+  }
+  
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initScopeExplorer);
+  } else {
+    initScopeExplorer();
+  }
+})();
+</script>
+```
+
+
+## Policy & Enabling Regulatory Framework
+
+```{=html}
+<div class="policy-explorer">
+  <div class="policy-list">
+    <div class="policy-item active" data-policy="1">
+      <div class="policy-num">01</div>
+      <div class="policy-info">
+        <h3>National Blue Economy Policy (2024)</h3>
+        <p>Overarching framework linking economic growth, marine spatial planning, and climate resilience.</p>
+      </div>
+      <div class="policy-details-data" style="display:none;">
+        <div class="pol-section">
+          <strong>Key Focus Areas:</strong>
+          <ul>
+            <li>Marine Spatial Planning (MSP) integration</li>
+            <li>Climate change adaptation and ocean resilience</li>
+            <li>Promoting sustainable ocean economy sectors</li>
+          </ul>
+        </div>
+        <div class="pol-section" style="margin-top: 10px;">
+          <strong>Seascape Role:</strong> Guides M-SSF coordinates to align economic output with local marine ecological capacity.
+        </div>
+      </div>
+    </div>
+    
+    <div class="policy-item" data-policy="2">
+      <div class="policy-num">02</div>
+      <div class="policy-info">
+        <h3>Fisheries Act (2003) & Policy (2015)</h3>
+        <p>Strategic directives for Ecosystem-Based Management (EBM) and Collaborative Fisheries.</p>
+      </div>
+      <div class="policy-details-data" style="display:none;">
+        <div class="pol-section">
+          <strong>Key Focus Areas:</strong>
+          <ul>
+            <li>Establishment of Beach Management Units (BMUs)</li>
+            <li>Co-management frameworks with local fishers</li>
+            <li>Artisanal gear regulation and enforcement</li>
+          </ul>
+        </div>
+        <div class="pol-section" style="margin-top: 10px;">
+          <strong>Seascape Role:</strong> Legally authorizes BMUs and CFMAs to enforce local zoning rules and check gear compliance.
+        </div>
+      </div>
+    </div>
+    
+    <div class="policy-item" data-policy="3">
+      <div class="policy-num">03</div>
+      <div class="policy-info">
+        <h3>MPRU Act (1994)</h3>
+        <p>Statutory foundation for MBREMP and community co-management through Village Liaison Committees (VLCs).</p>
+      </div>
+      <div class="policy-details-data" style="display:none;">
+        <div class="pol-section">
+          <strong>Key Focus Areas:</strong>
+          <ul>
+            <li>Designation of marine parks and core reserve zones</li>
+            <li>Resource extraction restrictions and permit schemes</li>
+            <li>Engagement via Village Liaison Committees (VLCs)</li>
+          </ul>
+        </div>
+        <div class="pol-section" style="margin-top: 10px;">
+          <strong>Seascape Role:</strong> Underpins MBREMP zoning, giving park authorities power to enforce core protected areas ($B \approx 12$).
+        </div>
+      </div>
+    </div>
+    
+    <div class="policy-item" data-policy="4">
+      <div class="policy-num">04</div>
+      <div class="policy-info">
+        <h3>Water Resources Management Act (2009)</h3>
+        <p>Manages upstream river basins (Ruvuma Basin Water Board) impacting estuary health.</p>
+      </div>
+      <div class="policy-details-data" style="display:none;">
+        <div class="pol-section">
+          <strong>Key Focus Areas:</strong>
+          <ul>
+            <li>Upstream freshwater flow allocations</li>
+            <li>River basin pollution and siltation controls</li>
+            <li>Statutory authority of River Basin Water Boards</li>
+          </ul>
+        </div>
+        <div class="pol-section" style="margin-top: 10px;">
+          <strong>Seascape Role:</strong> Links the Ruvuma Basin Water Board's planning to down-estuary mangrove and reef siltation management.
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="policy-visual">
+    <div class="visual-default" id="policy-default-view">
+      <img src="policy_framework.png" alt="Policy Framework Linkages">
+      <div class="visual-caption">Policy & Institutional Linkages in Mtwara</div>
+    </div>
+    <div class="visual-detail" id="policy-detail-view" style="display: none;">
+      <h4 id="detail-pol-title">Policy Details</h4>
+      <div id="detail-pol-content"></div>
+      <button class="back-to-img-btn" id="btn-back-to-policy-img">View Linkages Map</button>
+    </div>
+  </div>
+</div>
+
+<style>
+.policy-explorer {
+  display: flex;
+  gap: 20px;
+  height: 480px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.policy-list {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+.policy-list::-webkit-scrollbar {
+  width: 6px;
+}
+.policy-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+.policy-list::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 20px;
+}
+
+.policy-item {
+  display: flex;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-sizing: border-box;
+}
+
+.policy-item:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  transform: translateX(2px);
+}
+
+.policy-item.active {
+  background: #f0f7f9;
+  border-color: #004763;
+  border-left: 4px solid #004763;
+  padding-left: 11px;
+}
+
+.policy-num {
+  font-size: 1.1em;
+  font-weight: 800;
+  color: #0f766e;
+  opacity: 0.8;
+  line-height: 1.1;
+}
+
+.policy-info h3 {
+  font-size: 0.65em !important;
+  font-weight: 700;
+  color: #004763;
+  margin: 0 0 4px 0 !important;
+  line-height: 1.2;
+}
+
+.policy-info p {
+  font-size: 0.55em !important;
+  color: #475569;
+  margin: 0 !important;
+  line-height: 1.3 !important;
+}
+
+.policy-visual {
+  flex: 0.8;
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #cbd5e1;
+  height: 100%;
+  background: #f8fafc;
+  box-shadow: 0 4px 12px rgba(0,71,99,0.04);
+}
+
+.policy-visual .visual-default {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.policy-visual .visual-default img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #ffffff;
+  display: block;
+}
+
+.policy-visual .visual-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 71, 99, 0.85);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  color: #ffffff;
+  font-size: 0.55em;
+  padding: 6px 12px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.policy-visual .visual-detail {
+  padding: 16px;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#detail-pol-title {
+  font-size: 0.7em !important;
+  font-weight: 700 !important;
+  color: #004763 !important;
+  border-bottom: 2px solid #0f766e;
+  padding-bottom: 8px;
+  margin: 0 0 10px 0 !important;
+}
+
+#detail-pol-content {
+  font-size: 0.6em !important;
+  color: #334155;
+  line-height: 1.4;
+  flex-grow: 1;
+}
+
+#detail-pol-content ul {
+  margin: 5px 0 0 0;
+  padding-left: 18px;
+}
+
+#detail-pol-content li {
+  margin-bottom: 4px;
+}
+
+/* Print Compatibility */
+@media print, .print-pdf {
+  .policy-explorer {
+    display: block !important;
+    height: auto !important;
+  }
+  .policy-list {
+    display: block !important;
+    overflow: visible !important;
+  }
+  .policy-item {
+    margin-bottom: 12px !important;
+    page-break-inside: avoid;
+  }
+  .policy-details-data {
+    display: block !important;
+    margin-top: 10px !important;
+    border-top: 1px dashed #cbd5e1 !important;
+    padding-top: 10px !important;
+  }
+  .policy-visual {
+    display: none !important;
+  }
+}
+</style>
+
+<script>
+(function() {
+  function initPolicyExplorer() {
+    const explorer = document.querySelector('.policy-explorer');
+    if (!explorer) return;
+    
+    const items = explorer.querySelectorAll('.policy-item');
+    const defaultView = explorer.querySelector('#policy-default-view');
+    const detailView = explorer.querySelector('#policy-detail-view');
+    const detailTitle = explorer.querySelector('#detail-pol-title');
+    const detailContent = explorer.querySelector('#detail-pol-content');
+    const backBtn = explorer.querySelector('#btn-back-to-policy-img');
+    
+    function showDetail(item) {
+      items.forEach(i => i.classList.remove('active'));
+      item.classList.add('active');
+      
+      const title = item.querySelector('h3').textContent;
+      const detailsHtml = item.querySelector('.policy-details-data').innerHTML;
+      
+      detailTitle.textContent = title;
+      detailContent.innerHTML = detailsHtml;
+      
+      defaultView.style.display = 'none';
+      detailView.style.display = 'flex';
+    }
+    
+    items.forEach(item => {
+      item.addEventListener('click', () => {
+        showDetail(item);
+      });
+    });
+    
+    if (backBtn) {
+      backBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        items.forEach(i => i.classList.remove('active'));
+        detailView.style.display = 'none';
+        defaultView.style.display = 'block';
+      });
+    }
+  }
+  
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initPolicyExplorer);
+  } else {
+    initPolicyExplorer();
+  }
+})();
+</script>
+```
+
+## Challenges & Gap Analysis
+
+```{=html}
+<div class="gap-explorer">
+  <div class="gap-list">
+    <div class="gap-item active" data-gap="1">
+      <div class="gap-icon-marker">⚠️</div>
+      <div class="gap-info">
+        <h3>Fragmentation & Silos</h3>
+        <p>Siloed agency mandates with no shared planning or data systems.</p>
+      </div>
+      <div class="gap-details-data" style="display:none;">
+        <div class="gap-section">
+          <strong>The Problem:</strong>
+          <p>Uncoordinated agency mandates (MBREMP, TFS, District Councils, CFMAs) lead to conflicting resource use and policy blind spots.</p>
+        </div>
+        <div class="gap-section" style="margin-top: 10px;">
+          <strong>Strategic Management Action:</strong>
+          <p>Establish the Multi-Stakeholder Forum (M-SSF) as a unified planning and coordination secretariat under the Regional Commissioner.</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="gap-item" data-gap="2">
+      <div class="gap-icon-marker">📅</div>
+      <div class="gap-info">
+        <h3>Expired Mandates</h3>
+        <p>The MBREMP General Management Plan expired in 2010, stalling updates.</p>
+      </div>
+      <div class="gap-details-data" style="display:none;">
+        <div class="gap-section">
+          <strong>The Problem:</strong>
+          <p>Outdated management plans prevent modernization of spatial zoning and block legal enforcement against contemporary threats.</p>
+        </div>
+        <div class="gap-section" style="margin-top: 10px;">
+          <strong>Strategic Management Action:</strong>
+          <p>Formally gazette and adopt the updated MBREMP General Management Plan (GMP) to define clear, legally binding marine zones.</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="gap-item" data-gap="3">
+      <div class="gap-icon-marker">⚓</div>
+      <div class="gap-info">
+        <h3>Erosion of Co-management</h3>
+        <p>Local community committees lack active capacity, leadership, and funding.</p>
+      </div>
+      <div class="gap-details-data" style="display:none;">
+        <div class="gap-section">
+          <strong>The Problem:</strong>
+          <p>Artisanal fisheries co-management is weak. In Mikindani MC, 23 of 44 BMUs operate with expired, undemocratic committee leadership.</p>
+        </div>
+        <div class="gap-section" style="margin-top: 10px;">
+          <strong>Strategic Management Action:</strong>
+          <p>Revive democratic elections in local Beach Management Units (BMUs), build patrol capacity, and integrate BMU budgets into district plans.</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="gap-item" data-gap="4">
+      <div class="gap-icon-marker">💼</div>
+      <div class="gap-info">
+        <h3>Socio-Economic Pressures</h3>
+        <p>Top-down regulatory bans and job disputes cause community resistance.</p>
+      </div>
+      <div class="gap-details-data" style="display:none;">
+        <div class="gap-section">
+          <strong>The Problem:</strong>
+          <p>Enforcement creates resistance due to immediate food security needs, broken private employment promises, and credit exclusion.</p>
+        </div>
+        <div class="gap-section" style="margin-top: 10px;">
+          <strong>Strategic Management Action:</strong>
+          <p>Implement gender-equitable and climate-smart livelihoods (beekeeping, mariculture) and secure local NMB/CRDB micro-credits.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="gap-visual">
+    <div class="visual-default" id="gap-default-view">
+      <img src="mtwara_seascape_gap_analysis.png" alt="Gap Analysis Framework Diagram">
+      <div class="visual-caption">Gap Analysis Framework: Challenges to Solutions</div>
+    </div>
+    <div class="visual-detail" id="gap-detail-view" style="display: none;">
+      <h4 id="detail-gap-title">Challenge Details</h4>
+      <div id="detail-gap-content"></div>
+      <button class="back-to-img-btn" id="btn-back-to-gap-img">View Framework Map</button>
+    </div>
+  </div>
+</div>
+
+<style>
+.gap-explorer {
+  display: flex;
+  gap: 20px;
+  height: 480px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.gap-list {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+.gap-list::-webkit-scrollbar {
+  width: 6px;
+}
+.gap-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+.gap-list::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 20px;
+}
+
+.gap-item {
+  display: flex;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-sizing: border-box;
+  align-items: center;
+}
+
+.gap-item:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  transform: translateX(2px);
+}
+
+.gap-item.active {
+  background: #f0f7f9;
+  border-color: #004763;
+  border-left: 4px solid #004763;
+  padding-left: 11px;
+}
+
+.gap-icon-marker {
+  font-size: 1.1em;
+  opacity: 0.9;
+  line-height: 1;
+}
+
+.gap-info h3 {
+  font-size: 0.65em !important;
+  font-weight: 700;
+  color: #004763;
+  margin: 0 0 4px 0 !important;
+  line-height: 1.2;
+}
+
+.gap-info p {
+  font-size: 0.55em !important;
+  color: #475569;
+  margin: 0 !important;
+  line-height: 1.3 !important;
+}
+
+.gap-visual {
+  flex: 0.8;
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #cbd5e1;
+  height: 100%;
+  background: #f8fafc;
+  box-shadow: 0 4px 12px rgba(0,71,99,0.04);
+}
+
+.gap-visual .visual-default {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.gap-visual .visual-default img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #ffffff;
+  display: block;
+}
+
+.gap-visual .visual-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 71, 99, 0.85);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  color: #ffffff;
+  font-size: 0.55em;
+  padding: 6px 12px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.gap-visual .visual-detail {
+  padding: 16px;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#detail-gap-title {
+  font-size: 0.7em !important;
+  font-weight: 700 !important;
+  color: #004763 !important;
+  border-bottom: 2px solid #0f766e;
+  padding-bottom: 8px;
+  margin: 0 0 10px 0 !important;
+}
+
+#detail-gap-content {
+  font-size: 0.6em !important;
+  color: #334155;
+  line-height: 1.4;
+  flex-grow: 1;
+}
+
+#detail-gap-content strong {
+  font-size: 1em !important;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #0f766e;
+  letter-spacing: 0.05em;
+  margin-bottom: 4px;
+  display: block;
+}
+
+#detail-gap-content p {
+  margin: 0 0 12px 0 !important;
+}
+
+/* Print Compatibility */
+@media print, .print-pdf {
+  .gap-explorer {
+    display: block !important;
+    height: auto !important;
+  }
+  .gap-list {
+    display: block !important;
+    overflow: visible !important;
+  }
+  .gap-item {
+    margin-bottom: 12px !important;
+    page-break-inside: avoid;
+  }
+  .gap-details-data {
+    display: block !important;
+    margin-top: 10px !important;
+    border-top: 1px dashed #cbd5e1 !important;
+    padding-top: 10px !important;
+  }
+  .gap-visual {
+    display: none !important;
+  }
+}
+</style>
+
+<script>
+(function() {
+  function initGapExplorer() {
+    const explorer = document.querySelector('.gap-explorer');
+    if (!explorer) return;
+    
+    const items = explorer.querySelectorAll('.gap-item');
+    const defaultView = explorer.querySelector('#gap-default-view');
+    const detailView = explorer.querySelector('#gap-detail-view');
+    const detailTitle = explorer.querySelector('#detail-gap-title');
+    const detailContent = explorer.querySelector('#detail-gap-content');
+    const backBtn = explorer.querySelector('#btn-back-to-gap-img');
+    
+    function showDetail(item) {
+      items.forEach(i => i.classList.remove('active'));
+      item.classList.add('active');
+      
+      const title = item.querySelector('h3').textContent;
+      const detailsHtml = item.querySelector('.gap-details-data').innerHTML;
+      
+      detailTitle.textContent = title;
+      detailContent.innerHTML = detailsHtml;
+      
+      defaultView.style.display = 'none';
+      detailView.style.display = 'flex';
+    }
+    
+    items.forEach(item => {
+      item.addEventListener('click', () => {
+        showDetail(item);
+      });
+    });
+    
+    if (backBtn) {
+      backBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        items.forEach(i => i.classList.remove('active'));
+        detailView.style.display = 'none';
+        defaultView.style.display = 'block';
+      });
+    }
+  }
+  
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initGapExplorer);
+  } else {
+    initGapExplorer();
+  }
+})();
+</script>
+```
+
+
+# SEASCAPE ASSETS {background-image="images/IMG_1508.JPG" background-repeat="no-repeat" background-opacity="0.3"}
+
+
+## Benthic Habitats & Zonation
+The spatial distribution and extent of benthic and coastal habitats within the $1,570.84\text{ km}^2$ seascape:
+
+```{=html}
+<div class="habitats-explorer">
+  <div class="habitats-list">
+    
+    <!-- Habitat 1 -->
+    <div class="habitat-item active" data-habitat="1">
+      <div class="habitat-color-indicator color-mangrove"></div>
+      <div class="habitat-info">
+        <div class="habitat-name">Mangrove Forests</div>
+        <div class="habitat-gauge-container">
+          <div class="habitat-gauge gauge-mangrove" style="width: 30.43%;"></div>
+        </div>
+      </div>
+      <div class="habitat-stats">
+        <span class="stat-area">98.98 km²</span>
+        <span class="stat-pct">30.4%</span>
+      </div>
+      <div class="habitat-details-data" style="display:none;">
+        <div class="hab-section">
+          <strong>Spatial Extent:</strong>
+          <p>98.98 km² (9,897.73 ha) | Represents 30.4% of total mapped seascape habitats.</p>
+        </div>
+        <div class="hab-section">
+          <strong>Geomorphic Role & Significance:</strong>
+          <p>Coastal protection, blue carbon sink (Ruvuma estuary), wave attenuation, and fish nurseries.</p>
+        </div>
+        <div class="hab-section">
+          <strong>Strategic Priority Actions:</strong>
+          <ul>
+            <li>Enforce community-managed mangrove harvesting quotas</li>
+            <li>Restore high-salinity degraded zones in Ruvuma Estuary</li>
+            <li>Map siltation trends from upstream terrestrial activities</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Habitat 2 -->
+    <div class="habitat-item" data-habitat="2">
+      <div class="habitat-color-indicator color-sandy"></div>
+      <div class="habitat-info">
+        <div class="habitat-name">Sandy Substrate</div>
+        <div class="habitat-gauge-container">
+          <div class="habitat-gauge gauge-sandy" style="width: 23.04%;"></div>
+        </div>
+      </div>
+      <div class="habitat-stats">
+        <span class="stat-area">74.96 km²</span>
+        <span class="stat-pct">23.0%</span>
+      </div>
+      <div class="habitat-details-data" style="display:none;">
+        <div class="hab-section">
+          <strong>Spatial Extent:</strong>
+          <p>74.96 km² (7,495.80 ha) | Represents 23.0% of total mapped seascape habitats.</p>
+        </div>
+        <div class="hab-section">
+          <strong>Geomorphic Role & Significance:</strong>
+          <p>Intertidal feeding flats for migratory shorebirds, sea turtle nesting beaches, and filtration sediment barriers.</p>
+        </div>
+        <div class="hab-section">
+          <strong>Strategic Priority Actions:</strong>
+          <ul>
+            <li>Prohibit destructive industrial sand mining</li>
+            <li>Protect critical sea turtle nesting sites along outer beaches</li>
+            <li>Establish community-led litter collection programs</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Habitat 3 -->
+    <div class="habitat-item" data-habitat="3">
+      <div class="habitat-color-indicator color-coral"></div>
+      <div class="habitat-info">
+        <div class="habitat-name">Coral & Algal Reefs</div>
+        <div class="habitat-gauge-container">
+          <div class="habitat-gauge gauge-coral" style="width: 13.96%;"></div>
+        </div>
+      </div>
+      <div class="habitat-stats">
+        <span class="stat-area">45.40 km²</span>
+        <span class="stat-pct">14.0%</span>
+      </div>
+      <div class="habitat-details-data" style="display:none;">
+        <div class="hab-section">
+          <strong>Spatial Extent:</strong>
+          <p>45.40 km² (4,540.22 ha) | Represents 14.0% of total mapped seascape habitats.</p>
+        </div>
+        <div class="hab-section">
+          <strong>Geomorphic Role & Significance:</strong>
+          <p>Thermal refugia for fish stocks, marine biological engines, breakwaters reducing shoreline erosion, and eco-tourism hubs.</p>
+        </div>
+        <div class="hab-section">
+          <strong>Strategic Priority Actions:</strong>
+          <ul>
+            <li>Enforce absolute no-take zones in MBREMP Core Zones</li>
+            <li>Eliminate destructive blast fishing and beach seines</li>
+            <li>Support coral restoration via micro-fragmentation nurseries</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Habitat 4 -->
+    <div class="habitat-item" data-habitat="4">
+      <div class="habitat-color-indicator color-seagrass"></div>
+      <div class="habitat-info">
+        <div class="habitat-name">Seagrass Meadows</div>
+        <div class="habitat-gauge-container">
+          <div class="habitat-gauge gauge-seagrass" style="width: 12.80%;"></div>
+        </div>
+      </div>
+      <div class="habitat-stats">
+        <span class="stat-area">41.63 km²</span>
+        <span class="stat-pct">12.8%</span>
+      </div>
+      <div class="habitat-details-data" style="display:none;">
+        <div class="hab-section">
+          <strong>Spatial Extent:</strong>
+          <p>41.63 km² (4,162.91 ha) | Represents 12.8% of total mapped seascape habitats.</p>
+        </div>
+        <div class="hab-section">
+          <strong>Geomorphic Role & Significance:</strong>
+          <p>Artisanal fisheries nursery grounds, foraging habitats for green sea turtles, dugong grazing corridors, and sediment stabilizers.</p>
+        </div>
+        <div class="hab-section">
+          <strong>Strategic Priority Actions:</strong>
+          <ul>
+            <li>Enforce strict bans on bottom trawling and drag nets</li>
+            <li>Reduce watershed nutrient runoff from agricultural borders</li>
+            <li>Establish seagrass conservation monitoring protocols</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Habitat 5 -->
+    <div class="habitat-item" data-habitat="5">
+      <div class="habitat-color-indicator color-rubble"></div>
+      <div class="habitat-info">
+        <div class="habitat-name">Rubble Habitats</div>
+        <div class="habitat-gauge-container">
+          <div class="habitat-gauge gauge-rubble" style="width: 10.64%;"></div>
+        </div>
+      </div>
+      <div class="habitat-stats">
+        <span class="stat-area">34.61 km²</span>
+        <span class="stat-pct">10.6%</span>
+      </div>
+      <div class="habitat-details-data" style="display:none;">
+        <div class="hab-section">
+          <strong>Spatial Extent:</strong>
+          <p>34.61 km² (3,460.85 ha) | Represents 10.6% of total mapped seascape habitats.</p>
+        </div>
+        <div class="hab-section">
+          <strong>Geomorphic Role & Significance:</strong>
+          <p>Complex micro-niches for benthic invertebrates, hiding zones for juvenile demersal fish, and post-storm sediment stabilization blocks.</p>
+        </div>
+        <div class="hab-section">
+          <strong>Strategic Priority Actions:</strong>
+          <ul>
+            <li>Regulate vessel anchoring to prevent further mechanical damage</li>
+            <li>Track natural benthic recovery rates and colonization</li>
+            <li>Ban dynamite blast fishing to prevent rubble spread</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Habitat 6 -->
+    <div class="habitat-item" data-habitat="6">
+      <div class="habitat-color-indicator color-rocky"></div>
+      <div class="habitat-info">
+        <div class="habitat-name">Rocky Reefs</div>
+        <div class="habitat-gauge-container">
+          <div class="habitat-gauge gauge-rocky" style="width: 8.69%;"></div>
+        </div>
+      </div>
+      <div class="habitat-stats">
+        <span class="stat-area">28.27 km²</span>
+        <span class="stat-pct">8.7%</span>
+      </div>
+      <div class="habitat-details-data" style="display:none;">
+        <div class="hab-section">
+          <strong>Spatial Extent:</strong>
+          <p>28.27 km² (2,827.11 ha) | Represents 8.7% of total mapped seascape habitats.</p>
+        </div>
+        <div class="hab-section">
+          <strong>Geomorphic Role & Significance:</strong>
+          <p>Hard substrate for sessile organism attachment, habitat complexity in deeper channels, and targeting grounds for hook-and-line fishers.</p>
+        </div>
+        <div class="hab-section">
+          <strong>Strategic Priority Actions:</strong>
+          <ul>
+            <li>Register and monitor hook-and-line artisanal landings</li>
+            <li>Map reef-specific deep-water biodiversity indicators</li>
+            <li>Control collection of high-value benthic invertebrates (e.g. octopus)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Habitat 7 -->
+    <div class="habitat-item" data-habitat="7">
+      <div class="habitat-color-indicator color-mats"></div>
+      <div class="habitat-info">
+        <div class="habitat-name">Microalgal Mats</div>
+        <div class="habitat-gauge-container">
+          <div class="habitat-gauge gauge-mats" style="width: 1.00%;"></div>
+        </div>
+      </div>
+      <div class="habitat-stats">
+        <span class="stat-area">1.45 km²</span>
+        <span class="stat-pct">0.5%</span>
+      </div>
+      <div class="habitat-details-data" style="display:none;">
+        <div class="hab-section">
+          <strong>Spatial Extent:</strong>
+          <p>1.45 km² (145.22 ha) | Represents 0.5% of total mapped seascape habitats.</p>
+        </div>
+        <div class="hab-section">
+          <strong>Geomorphic Role & Significance:</strong>
+          <p>Intertidal nutrient cycling, sediment binding in salt pans and estuaries, and food source for micro-grazers.</p>
+        </div>
+        <div class="hab-section">
+          <strong>Strategic Priority Actions:</strong>
+          <ul>
+            <li>Establish nutrient baseline monitoring models</li>
+            <li>Control aquaculture and salt pan wastewater runoff discharges</li>
+            <li>Map spatial distributions in Mnazi Bay lagoons</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="habitat-detail" id="habitat-detail-panel">
+    <!-- Selected habitat details populated dynamically -->
+  </div>
+</div>
+
+<div class="habitats-footer">
+  Data Source: Allen Coral Atlas & Global Mangrove Watch (2024)
+</div>
+
+<style>
+.habitats-explorer {
+  display: flex;
+  gap: 20px;
+  height: 440px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.habitats-list {
+  flex: 1.1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+.habitats-list::-webkit-scrollbar {
+  width: 6px;
+}
+.habitats-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+.habitats-list::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 20px;
+}
+
+.habitat-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-sizing: border-box;
+}
+
+.habitat-item:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  transform: translateX(2px);
+}
+
+.habitat-item.active {
+  background: #f0f7f9;
+  border-color: #004763;
+  border-left: 4px solid #004763;
+  padding-left: 9px;
+}
+
+.habitat-color-indicator {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.color-mangrove { background-color: #14532d; }
+.color-sandy { background-color: #eab308; }
+.color-coral { background-color: #f43f5e; }
+.color-seagrass { background-color: #10b981; }
+.color-rubble { background-color: #b45309; }
+.color-rocky { background-color: #64748b; }
+.color-mats { background-color: #84cc16; }
+
+.habitat-info {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.habitat-name {
+  font-size: 0.65em !important;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.habitat-gauge-container {
+  height: 6px;
+  background-color: #e2e8f0;
+  border-radius: 4px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.habitat-gauge {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.4s ease;
+}
+
+.gauge-mangrove { background-color: #14532d; }
+.gauge-sandy { background-color: #eab308; }
+.gauge-coral { background-color: #f43f5e; }
+.gauge-seagrass { background-color: #10b981; }
+.gauge-rubble { background-color: #b45309; }
+.gauge-rocky { background-color: #64748b; }
+.gauge-mats { background-color: #84cc16; }
+
+.habitat-stats {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-size: 0.55em;
+  font-weight: 600;
+  color: #475569;
+  flex-shrink: 0;
+  width: 70px;
+}
+
+.stat-area {
+  color: #1e293b;
+  font-weight: 700;
+}
+
+.habitat-detail {
+  flex: 0.9;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 12px;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.hab-detail-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 8px;
+  margin-bottom: 4px;
+}
+
+.hab-detail-title {
+  font-size: 0.75em !important;
+  font-weight: 700 !important;
+  color: #004763 !important;
+  margin: 0 !important;
+}
+
+.hab-section {
+  margin-bottom: 10px;
+}
+
+.hab-section strong {
+  font-size: 0.6em !important;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #0f766e;
+  letter-spacing: 0.05em;
+  margin-bottom: 3px;
+  display: block;
+}
+
+.hab-section p {
+  font-size: 0.6em !important;
+  color: #334155;
+  margin: 0 !important;
+  line-height: 1.35;
+}
+
+.hab-section ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.hab-section li {
+  font-size: 0.6em !important;
+  color: #334155;
+  margin-bottom: 3px;
+  line-height: 1.3;
+}
+
+.habitats-footer {
+  font-size: 0.5em;
+  color: #64748b;
+  margin-top: 10px;
+  text-align: right;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 5px;
+}
+
+/* Print compatibility */
+@media print, .print-pdf {
+  .habitats-explorer {
+    display: block !important;
+    height: auto !important;
+  }
+  .habitats-list {
+    display: block !important;
+    overflow: visible !important;
+    padding-right: 0 !important;
+  }
+  .habitat-item {
+    margin-bottom: 12px !important;
+    page-break-inside: avoid;
+  }
+  .habitat-details-data {
+    display: block !important;
+    margin-top: 10px !important;
+    border-top: 1px dashed #cbd5e1 !important;
+    padding-top: 10px !important;
+  }
+  .habitat-detail {
+    display: none !important;
+  }
+  .hab-section strong {
+    font-size: 0.55em !important;
+  }
+  .hab-section p, .hab-section li {
+    font-size: 0.55em !important;
+  }
+}
+</style>
+
+<script>
+(function() {
+  function initHabitatsExplorer() {
+    const explorer = document.querySelector('.habitats-explorer');
+    if (!explorer) return;
+    
+    const items = explorer.querySelectorAll('.habitat-item');
+    const detailPanel = explorer.querySelector('#habitat-detail-panel');
+    
+    function selectHabitat(item) {
+      items.forEach(i => i.classList.remove('active'));
+      item.classList.add('active');
+      
+      const name = item.querySelector('.habitat-name').textContent;
+      const colorIndicator = item.querySelector('.habitat-color-indicator').cloneNode(true);
+      const detailsHtml = item.querySelector('.habitat-details-data').innerHTML;
+      
+      detailPanel.innerHTML = '';
+      
+      const header = document.createElement('div');
+      header.className = 'hab-detail-header';
+      header.appendChild(colorIndicator);
+      
+      const title = document.createElement('h4');
+      title.className = 'hab-detail-title';
+      title.textContent = name;
+      header.appendChild(title);
+      
+      detailPanel.appendChild(header);
+      
+      const body = document.createElement('div');
+      body.className = 'hab-detail-body';
+      body.innerHTML = detailsHtml;
+      
+      detailPanel.appendChild(body);
+    }
+    
+    items.forEach(item => {
+      item.addEventListener('click', () => {
+        selectHabitat(item);
+      });
+    });
+    
+    // Initial selection
+    if (items.length > 0) {
+      selectHabitat(items[0]);
+    }
+  }
+  
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initHabitatsExplorer);
+  } else {
+    initHabitatsExplorer();
+  }
+})();
+</script>
+```
+
+## Priority Fisheries & Biomass Thresholds
+
+```{=html}
+<div class="biomass-explorer">
+  <div class="biomass-left">
+    <div class="biomass-selector">
+      <button class="biomass-tab active" data-zone="core">MBREMP Core Protected Zones</button>
+      <button class="biomass-tab" data-zone="open">Open-Access Fishing Areas</button>
+    </div>
+    
+    <div class="biomass-details" id="biomass-details-panel">
+      <!-- Dynamically updated -->
+    </div>
+  </div>
+
+  <div class="biomass-right">
+    <div class="biomass-visual-toggle" id="biomass-media-view">
+      <img src="fish_biomass.png" alt="Comparative fish biomass from TNC/IUCN Ecological Surveys (2026)">
+      <div class="visual-caption">Comparative Fish Biomass (Individuals per 100 m²)</div>
+    </div>
+    
+    <div class="biomass-gauge-panel" id="biomass-gauge-view" style="display: none;">
+      <h4 class="gauge-title">Biomass Health Gauge</h4>
+      <div class="gauge-axis-container">
+        <div class="gauge-bar-track">
+          <div class="gauge-danger-zone"></div>
+          <div class="gauge-safe-zone"></div>
+          <div class="gauge-threshold-line">
+            <span class="threshold-label">Threshold = 2</span>
+          </div>
+          <div class="gauge-pointer" id="biomass-pointer-indicator"></div>
+        </div>
+      </div>
+      <div class="gauge-legend">
+        <span>0 (Degraded)</span>
+        <span>15 (Pristine)</span>
+      </div>
+      <button class="back-to-img-btn" id="btn-back-to-biomass-img">View Biomass Chart</button>
+    </div>
+  </div>
+</div>
+
+<style>
+.biomass-explorer {
+  display: flex;
+  gap: 20px;
+  height: 440px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.biomass-left {
+  flex: 1.1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.biomass-selector {
+  display: flex;
+  gap: 6px;
+  background: #f1f5f9;
+  padding: 3px;
+  border-radius: 6px;
+}
+
+.biomass-tab {
+  flex: 1;
+  padding: 8px 12px;
+  border: none;
+  background: transparent;
+  font-size: 0.6em !important;
+  font-weight: 700;
+  color: #475569;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+  text-align: center;
+}
+
+.biomass-tab.active {
+  background: #ffffff;
+  color: #004763;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.biomass-details {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 16px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02);
+}
+
+.biomass-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 8px;
+  margin-bottom: 4px;
+}
+
+.biomass-val-title {
+  font-size: 0.75em !important;
+  font-weight: 800 !important;
+  color: #004763 !important;
+  margin: 0 !important;
+}
+
+.biomass-badge {
+  font-size: 0.85em;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.badge-resilient {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.badge-degraded {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.bio-section strong {
+  font-size: 0.6em !important;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #0f766e;
+  letter-spacing: 0.05em;
+  margin-bottom: 3px;
+  display: block;
+}
+
+.bio-section p {
+  font-size: 0.6em !important;
+  color: #334155;
+  margin: 0 !important;
+  line-height: 1.35;
+}
+
+.biomass-right {
+  flex: 0.9;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #cbd5e1;
+  height: 100%;
+  background: #f8fafc;
+  box-shadow: 0 4px 12px rgba(0,71,99,0.04);
+}
+
+.biomass-visual-toggle {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  cursor: pointer;
+}
+
+.biomass-visual-toggle img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #ffffff;
+  display: block;
+}
+
+.biomass-visual-toggle .visual-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 71, 99, 0.85);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  color: #ffffff;
+  font-size: 0.5em;
+  padding: 6px 12px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.biomass-gauge-panel {
+  padding: 16px;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.gauge-title {
+  font-size: 0.7em !important;
+  font-weight: 700 !important;
+  color: #004763 !important;
+  margin: 0 0 10px 0 !important;
+}
+
+.gauge-axis-container {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.gauge-bar-track {
+  width: 90%;
+  height: 24px;
+  background: #e2e8f0;
+  border-radius: 12px;
+  position: relative;
+  overflow: visible;
+  border: 1px solid #cbd5e1;
+}
+
+.gauge-danger-zone {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 13.33%; /* 2 out of 15 */
+  background: #fca5a5;
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+  opacity: 0.7;
+}
+
+.gauge-safe-zone {
+  position: absolute;
+  left: 13.33%;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  background: #86efac;
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
+  opacity: 0.5;
+}
+
+.gauge-threshold-line {
+  position: absolute;
+  left: 13.33%;
+  top: -15px;
+  bottom: -15px;
+  width: 2px;
+  background: #dc2626;
+  z-index: 5;
+}
+
+.threshold-label {
+  position: absolute;
+  top: -16px;
+  transform: translateX(-50%);
+  font-size: 0.75em;
+  font-weight: bold;
+  color: #dc2626;
+  white-space: nowrap;
+}
+
+.gauge-pointer {
+  position: absolute;
+  top: -6px;
+  width: 12px;
+  height: 34px;
+  background: #004763;
+  border: 2px solid #ffffff;
+  border-radius: 4px;
+  transform: translateX(-50%);
+  z-index: 10;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+  transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.gauge-legend {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.55em;
+  color: #475569;
+  font-weight: 600;
+  padding: 0 10px;
+  margin-top: -10px;
+  margin-bottom: 20px;
+}
+
+/* Print compatibility */
+@media print, .print-pdf {
+  .biomass-explorer {
+    display: block !important;
+    height: auto !important;
+  }
+  .biomass-selector {
+    display: none !important;
+  }
+  .biomass-details {
+    display: none !important;
+  }
+  .biomass-right {
+    display: none !important;
+  }
+  .biomass-print-content {
+    display: block !important;
+  }
+}
+</style>
+
+<div class="biomass-print-content" style="display:none;">
+  <p><strong>Artisanal Fisheries Targeting:</strong> Demersal fish (snappers), pelagics (tuna, kingfish), invertebrates (sea cucumbers, octopus).</p>
+  <p><strong>The Resilience Threshold:</strong> $B_{\text{threshold}} = 2 \text{ individuals} / 100\text{ m}^2$ (Critical reef self-recovery limit).</p>
+  <ul>
+    <li><strong>MBREMP Core Protected Zones</strong>: $B \approx 12$ (Resilient)</li>
+    <li><strong>Open-Access Areas</strong>: $B < 2$ (Degraded/Vulnerable)</li>
+  </ul>
+</div>
+
+<script>
+(function() {
+  const bioDetails = {
+    core: {
+      title: "Core Protected Zones (MBREMP)",
+      badgeText: "Resilient",
+      badgeClass: "badge-resilient",
+      biomassVal: "~12 individuals / 100 m²",
+      pointerPct: "80%", // 12/15
+      desc: "Strictly enforced closed areas and community-managed marine reserve cores.",
+      ecological: "Healthy coral cover, robust fish size structures, high reproductive capability, and stable trophic balance. Serves as biological engines to seed surrounding areas via larval spillover.",
+      action: "Maintain absolute no-take regulations, expand community-led boundaries, and fund joint marine ranger compliance patrols."
+    },
+    open: {
+      title: "Open-Access Fishing Areas",
+      badgeText: "Degraded / Vulnerable",
+      badgeClass: "badge-degraded",
+      biomassVal: "< 2 individuals / 100 m²",
+      pointerPct: "10%", // 1.5/15
+      desc: "Unregulated or weakly managed fishing zones open to artisanal nets and lines.",
+      ecological: "Below the critical self-recovery threshold ($B < 2$). Reefs suffer from coral-algae phase shifts, low fish reproduction, and rapid structural erosion from illegal gear.",
+      action: "Introduce seasonal zoning closures, restrict beach seines, and transition local fishers to sustainable deep-sea pelagic rigs or seaweed mariculture."
+    }
+  };
+
+  function initBiomassExplorer() {
+    const explorer = document.querySelector('.biomass-explorer');
+    if (!explorer) return;
+
+    const tabs = explorer.querySelectorAll('.biomass-tab');
+    const detailsPanel = explorer.querySelector('#biomass-details-panel');
+    const mediaView = explorer.querySelector('#biomass-media-view');
+    const gaugeView = explorer.querySelector('#biomass-gauge-view');
+    const pointer = explorer.querySelector('#biomass-pointer-indicator');
+    const backBtn = explorer.querySelector('#btn-back-to-biomass-img');
+
+    function selectZone(zoneKey) {
+      const data = bioDetails[zoneKey];
+      
+      // Update tabs
+      tabs.forEach(t => {
+        t.classList.remove('active');
+        if (t.getAttribute('data-zone') === zoneKey) t.classList.add('active');
+      });
+
+      // Update details card
+      detailsPanel.innerHTML = `
+        <div class="biomass-header-row">
+          <h4 class="biomass-val-title">${data.title}</h4>
+          <span class="biomass-badge ${data.badgeClass}">${data.badgeText}</span>
+        </div>
+        <div class="bio-section">
+          <strong>Observed Biomass:</strong>
+          <p class="scp-highlight-val" style="margin-bottom: 2px !important;">${data.biomassVal}</p>
+        </div>
+        <div class="bio-section">
+          <strong>Zone Context:</strong>
+          <p>${data.desc}</p>
+        </div>
+        <div class="bio-section">
+          <strong>Ecological Impact:</strong>
+          <p>${data.ecological}</p>
+        </div>
+        <div class="bio-section">
+          <strong>Management Actions Required:</strong>
+          <p>${data.action}</p>
+        </div>
+      `;
+
+      // Update gauge pointer position
+      pointer.style.left = data.pointerPct;
+
+      // Show gauge
+      mediaView.style.display = 'none';
+      gaugeView.style.display = 'flex';
+    }
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        selectZone(tab.getAttribute('data-zone'));
+      });
+    });
+
+    mediaView.addEventListener('click', () => {
+      selectZone('core');
+    });
+
+    if (backBtn) {
+      backBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        tabs.forEach(t => t.classList.remove('active'));
+        gaugeView.style.display = 'none';
+        mediaView.style.display = 'block';
+      });
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initBiomassExplorer);
+  } else {
+    initBiomassExplorer();
+  }
+})();
+</script>
+```
+
+## Megafauna & Transboundary Challenges
+
+```{=html}
+<div class="megafauna-explorer">
+  <div class="megafauna-selector">
+    <button class="megafauna-tab active" data-tab="megafauna">🎦 Priority Marine Megafauna</button>
+    <button class="megafauna-tab" data-tab="transboundary">🤝 Transboundary Coordination</button>
+  </div>
+
+  <div class="megafauna-content-deck">
+    
+    <!-- Megafauna Panel -->
+    <div class="megafauna-panel active" id="panel-megafauna">
+      <div class="megafauna-inner-list">
+        
+        <div class="mega-item active" data-species="dolphin">
+          <span class="mega-species-icon">🐬</span>
+          <div class="mega-species-info">
+            <h4>Dolphins (Tursiops aduncus)</h4>
+            <p>Mnazi Bay & Ruvuma estuary residents.</p>
+          </div>
+          <div class="mega-details-data" style="display:none;">
+            <div class="mega-sec">
+              <strong>Key Threats:</strong> Vulnerable to seismic survey noises, dredging turbidity, and gillnet entanglements.
+            </div>
+            <div class="mega-sec" style="margin-top: 6px;">
+              <strong>Strategic Action:</strong> Define seasonal acoustic buffers and regulate industrial gas extraction vessels.
+            </div>
+          </div>
+        </div>
+
+        <div class="mega-item" data-species="whale">
+          <span class="mega-species-icon">🐋</span>
+          <div class="mega-species-info">
+            <h4>Humpback Whales</h4>
+            <p>Migratory visitors (July – November).</p>
+          </div>
+          <div class="mega-details-data" style="display:none;">
+            <div class="mega-sec">
+              <strong>Key Threats:</strong> Ship strikes in deepwater transport lanes and commercial marine net disruptions.
+            </div>
+            <div class="mega-sec" style="margin-top: 6px;">
+              <strong>Strategic Action:</strong> Establish whale-watching guidelines and route shipping lanes away from migratory paths.
+            </div>
+          </div>
+        </div>
+
+        <div class="mega-item" data-species="turtle">
+          <span class="mega-species-icon">🐢</span>
+          <div class="mega-species-info">
+            <h4>Sea Turtles (Green & Hawksbill)</h4>
+            <p>Foraging and beach-nesting populations.</p>
+          </div>
+          <div class="mega-details-data" style="display:none;">
+            <div class="mega-sec">
+              <strong>Key Threats:</strong> Egg poaching on remote beaches, seagrass destruction, and plastic ingestion.
+            </div>
+            <div class="mega-sec" style="margin-top: 6px;">
+              <strong>Strategic Action:</strong> Fund community beach patrols and enforce drag-net bans in seagrass meadows.
+            </div>
+          </div>
+        </div>
+
+        <div class="mega-item" data-species="dugong">
+          <span class="mega-species-icon">🧜</span>
+          <div class="mega-species-info">
+            <h4>Dugongs (Dugong dugon)</h4>
+            <p>Regionally rare; potential Ruvuma estuary refuge.</p>
+          </div>
+          <div class="mega-details-data" style="display:none;">
+            <div class="mega-sec">
+              <strong>Key Threats:</strong> Extreme seagrass fragmentation and mortality from deep set gillnets.
+            </div>
+            <div class="mega-sec" style="margin-top: 6px;">
+              <strong>Strategic Action:</strong> Prohibit gillnets in known historic habitats and assess transboundary populations.
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="megafauna-species-detail" id="species-detail-panel">
+        <!-- Dynamically updated -->
+      </div>
+    </div>
+
+    <!-- Transboundary Panel -->
+    <div class="megafauna-panel" id="panel-transboundary" style="display: none;">
+      <div class="transboundary-grid">
+        
+        <div class="tb-card">
+          <div class="tb-num">01</div>
+          <div class="tb-text">
+            <h4>Shared Fish Stock Management</h4>
+            <p>Develop joint assessments and quotas for transboundary stocks (demersals & pelagics) utilizing Ruvuma Estuary corridors.</p>
+          </div>
+        </div>
+
+        <div class="tb-card">
+          <div class="tb-num">02</div>
+          <div class="tb-text">
+            <h4>Cross-Border Gear Smuggling</h4>
+            <p>Coordinate legal checks and border seizures with Mozambique's INAMAR to stop beach seine trafficking across the Ruvuma River.</p>
+          </div>
+        </div>
+
+        <div class="tb-card">
+          <div class="tb-num">03</div>
+          <div class="tb-text">
+            <h4>Joint Border Ranger Patrols</h4>
+            <p>Form joint community and park ranger patrol teams to enforce zoning maps, check licenses, and secure border sanctuaries.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<style>
+.megafauna-explorer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 460px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.megafauna-selector {
+  display: flex;
+  gap: 6px;
+  background: #f1f5f9;
+  padding: 3px;
+  border-radius: 6px;
+  align-self: flex-start;
+}
+
+.megafauna-tab {
+  padding: 6px 12px;
+  border: none;
+  background: transparent;
+  font-size: 0.6em !important;
+  font-weight: 700;
+  color: #475569;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.megafauna-tab.active {
+  background: #ffffff;
+  color: #004763;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.megafauna-content-deck {
+  flex-grow: 1;
+  position: relative;
+  height: 100%;
+}
+
+.megafauna-panel {
+  display: flex;
+  gap: 20px;
+  height: 100%;
+  width: 100%;
+}
+
+.megafauna-inner-list {
+  flex: 1.1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow-y: auto;
+}
+
+.mega-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-sizing: border-box;
+}
+
+.mega-item:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+.mega-item.active {
+  background: #f0f7f9;
+  border-color: #004763;
+  border-left: 4px solid #004763;
+  padding-left: 7px;
+}
+
+.mega-species-icon {
+  font-size: 1.1em;
+}
+
+.mega-species-info h4 {
+  font-size: 0.6em !important;
+  font-weight: 700;
+  color: #004763;
+  margin: 0 !important;
+}
+
+.mega-species-info p {
+  font-size: 0.52em !important;
+  color: #64748b;
+  margin: 0 !important;
+}
+
+.megafauna-species-detail {
+  flex: 0.9;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.mega-detail-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 6px;
+}
+
+.mega-detail-title {
+  font-size: 0.7em !important;
+  font-weight: 700 !important;
+  color: #004763 !important;
+  margin: 0 !important;
+}
+
+.mega-sec strong {
+  font-size: 0.6em !important;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #0f766e;
+  letter-spacing: 0.05em;
+  margin-bottom: 2px;
+  display: block;
+}
+
+.mega-sec p {
+  font-size: 0.6em !important;
+  color: #334155;
+  margin: 0 !important;
+  line-height: 1.35;
+}
+
+/* Transboundary styles */
+.transboundary-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.tb-card {
+  display: flex;
+  gap: 14px;
+  padding: 12px 16px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.01);
+}
+
+.tb-num {
+  font-size: 1.1em;
+  font-weight: 800;
+  color: #0f766e;
+  opacity: 0.8;
+}
+
+.tb-text h4 {
+  font-size: 0.62em !important;
+  font-weight: 700;
+  color: #004763;
+  margin: 0 0 2px 0 !important;
+}
+
+.tb-text p {
+  font-size: 0.55em !important;
+  color: #475569;
+  margin: 0 !important;
+  line-height: 1.3;
+}
+
+/* Print compatibility */
+@media print, .print-pdf {
+  .megafauna-explorer {
+    display: block !important;
+    height: auto !important;
+  }
+  .megafauna-selector {
+    display: none !important;
+  }
+  .megafauna-panel {
+    display: block !important;
+  }
+  .megafauna-inner-list {
+    display: block !important;
+  }
+  .mega-item {
+    margin-bottom: 12px !important;
+    page-break-inside: avoid;
+  }
+  .mega-details-data {
+    display: block !important;
+    margin-top: 10px !important;
+    border-top: 1px dashed #cbd5e1 !important;
+    padding-top: 10px !important;
+  }
+  .megafauna-species-detail {
+    display: none !important;
+  }
+  #panel-transboundary {
+    display: block !important;
+    margin-top: 20px !important;
+    page-break-before: always;
+  }
+}
+</style>
+
+<script>
+(function() {
+  function initMegafaunaExplorer() {
+    const explorer = document.querySelector('.megafauna-explorer');
+    if (!explorer) return;
+
+    const tabs = explorer.querySelectorAll('.megafauna-tab');
+    const panelMegafauna = explorer.querySelector('#panel-megafauna');
+    const panelTransboundary = explorer.querySelector('#panel-transboundary');
+    
+    // Species items inside megafauna panel
+    const speciesItems = explorer.querySelectorAll('.mega-item');
+    const speciesDetail = explorer.querySelector('#species-detail-panel');
+
+    function selectTab(tabName) {
+      tabs.forEach(t => {
+        t.classList.remove('active');
+        if (t.getAttribute('data-tab') === tabName) t.classList.add('active');
+      });
+
+      if (tabName === 'megafauna') {
+        panelTransboundary.style.display = 'none';
+        panelMegafauna.style.display = 'flex';
+      } else {
+        panelMegafauna.style.display = 'none';
+        panelTransboundary.style.display = 'block';
+      }
+    }
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        selectTab(tab.getAttribute('data-tab'));
+      });
+    });
+
+    function selectSpecies(item) {
+      speciesItems.forEach(i => i.classList.remove('active'));
+      item.classList.add('active');
+
+      const name = item.querySelector('h4').textContent;
+      const icon = item.querySelector('.mega-species-icon').textContent;
+      const detailsHtml = item.querySelector('.mega-details-data').innerHTML;
+
+      speciesDetail.innerHTML = `
+        <div class="mega-detail-header">
+          <span style="font-size:1.1em">${icon}</span>
+          <h4 class="mega-detail-title">${name}</h4>
+        </div>
+        <div class="mega-detail-body">
+          ${detailsHtml}
+        </div>
+      `;
+    }
+
+    speciesItems.forEach(item => {
+      item.addEventListener('click', () => {
+        selectSpecies(item);
+      });
+    });
+
+    // Initial species selection
+    if (speciesItems.length > 0) {
+      selectSpecies(speciesItems[0]);
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initMegafaunaExplorer);
+  } else {
+    initMegafaunaExplorer();
+  }
+})();
+</script>
+```
+
+
+
+# STAKEHOLDER MAPPING & ANALYSIS {background-image="images/FGD TUMCA - Livestock.jpg" background-repeat="no-repeat" background-opacity="0.3"}
+
+## Stakeholder Analysis {background-image="images/_JAY1835.JPG" background-repeat="no-repeat" background-opacity="0.2"}
+
+To establish a polycentric governance model, stakeholders were mapped and evaluated influence using **Multi-Criteria Decision Analysis (MCDA)**.
+
+### The Weighted Score:
+$$\text{Score} = (LM \times 0.30) + (LL \times 0.20) + (RC \times 0.20) + (OC \times 0.10) + (RI \times 0.20)$$
+
+::: {.three-col}
+::: {.highlight-box}
+[LM (30%) & LL (20%)]{.box-title}
+*   **Legal Mandate (LM)**: Statutory authority to enforce.
+*   **Local Legitimacy (LL)**: Community trust & social license.
+:::
+
+::: {.highlight-box}
+[RC (20%) & OC (10%)]{.box-title}
+*   **Resource Control (RC)**: Financial & infrastructural capacity.
+*   **Operational Capacity (OC)**: Technical execution ability.
+:::
+
+::: {.highlight-box}
+[RI (20%)]{.box-title}
+*   **Risk/Impact (RI)**: Consequences of excluding the stakeholder from decisions.
+:::
+:::
+
+
+## Stakeholder Categorization
+
+
+```{r}
+
+library(tibble)
+library(gt)
+
+sta = tribble(
+  ~Stakeholder, ~LM, ~LL, ~RC, ~OC, ~RI, ~Score,
+  "MLF", 5, 3, 4, 4, 5, 4.30,
+  "MTWARA DC", 5, 3, 4, 4, 5, 4.30,
+  "MIKINDANI MC", 5, 3, 4, 4, 5, 4.30,
+  "MPRU", 5, 3, 4, 4, 5, 4.30,
+  "MTWARA RO", 5, 4, 3, 4, 5, 4.30,
+  "TPDF", 5, 4, 4, 2, 5, 4.30,
+  "SIDO", 4, 5, 4, 4, 4, 4.20,
+  "PURA", 5, 4, 4, 3, 4, 4.20,
+  "TFS", 5, 3, 4, 4, 4, 4.10,
+  "MBREMP", 5, 3, 3, 4, 5, 4.10,
+  "Cashew Board (CBT)", 5, 4, 4, 2, 4, 4.10,
+  "TARI NALIENDELE", 5, 4, 4, 4, 3, 4.10,
+  "NEMC", 5, 3, 3, 4, 5, 4.10,
+  "RSCBWB", 5, 3, 3, 4, 5, 4.10,
+  "TPA", 5, 3, 4, 2, 4, 3.90,
+  "DSFA", 4, 3, 4, 4, 4, 3.80,
+  "TPDC", 5, 3, 4, 2, 3, 3.70,
+  "Religious\nFaith Leaders", 3, 5, 3, 2, 5, 3.70,
+  "MAMKU", 4, 4, 4, 3, 3, 3.70,
+  "TANECU", 4, 4, 4, 3, 3, 3.70,
+  "FETA", 4, 4, 3, 4, 3, 3.60,
+  "Police", 5, 3, 3, 2, 3, 3.50,
+  "District & Local Courts", 5, 3, 3, 2, 3, 3.50,
+  "Influential Fishers", 2, 5, 3, 3, 5, 3.50,
+  "BEI groups", 3, 5, 2, 2, 5, 3.50,
+  "TASAC", 4, 3, 3, 2, 4, 3.40,
+  "IUCN", 3, 4, 4, 3, 3, 3.40,
+  "TALIRI", 5, 3, 3, 3, 2, 3.40,
+  "TAFIRI", 5, 3, 1, 4, 3, 3.30,
+  "Media", 2, 4, 3, 2, 5, 3.20,
+  "UDSM", 1, 3, 3, 5, 5, 3.00,
+  "DANGOTE", 1, 3, 5, 2, 4, 2.90,
+  "WWF", 1, 4, 4, 4, 3, 2.90,
+  "EU", 1, 4, 5, 3, 2, 2.80,
+  "SUA", 1, 3, 3, 4, 4, 2.70,
+  "Fish Processors", 1, 5, 1, 2, 5, 2.70,
+  "CFMAs", 2, 3, 1, 2, 5, 2.60,
+  "TRADE AID", 1, 5, 2, 5, 2, 2.60,
+  "Youth Groups", 1, 5, 1, 1, 5, 2.60,
+  "Women's Groups", 1, 5, 1, 1, 5, 2.60,
+  "Pastoralist Groups", 1, 2, 4, 1, 5, 2.60,
+  "BMUs", 2, 3, 1, 1, 5, 2.50,
+  "LNG Investors", 1, 3, 3, 2, 4, 2.50,
+  "Fishers Cooperatives", 1, 3, 1, 3, 5, 2.40,
+  "VNRCs", 2, 3, 1, 1, 4, 2.30,
+  "VLCs", 2, 3, 1, 1, 4, 2.30,
+  "Salt Association", 1, 3, 1, 3, 4, 2.20,
+  "1 ACRE", 1, 3, 4, 3, 1, 2.20,
+  "MWANI", 1, 3, 3, 3, 2, 2.20,
+  "CRDB", 1, 4, 4, 1, 1, 2.20,
+  "AFO", 1, 3, 3, 4, 1, 2.10,
+  "ASUTA", 1, 3, 3, 4, 1, 2.10,
+  "WCS", 1, 3, 3, 4, 1, 2.10,
+  "MSOWAPU", 1, 4, 3, 2, 1, 2.10,
+  "Kilimo Trust", 1, 3, 3, 3, 1, 2.00,
+  "NMB", 1, 4, 3, 1, 1, 2.00,
+  "TADB", 1, 4, 3, 1, 1, 2.00,
+  "TNC", 1, 1, 4, 4, 1, 1.90,
+  "WFP", 1, 2, 3, 4, 1, 1.90,
+  "Kiwanda \ncha Korosho", 1, 2, 2, 1, 2, 1.60,
+  "National\nMuseum", 1, 1, 3, 2, 1, 1.50,
+  "TWCC", 1, 2, 2, 1, 1, 1.40,
+  "TNCC", 1, 2, 2, 1, 1, 1.40,
+  "LANGO", 1, 2, 2, 1, 1, 1.40,
+  "ECO2", 1, 2, 1, 2, 1, 1.30,
+  "Chimbende Enterprises", 1, 2, 1, 2, 1, 1.30,
+  "Ashraf Company", 1, 2, 1, 2, 1, 1.30,
+  "Alfa Crust", 1, 2, 1, 2, 1, 1.30,
+  "Kiwanda \ncha Nondo", 1, 1, 2, 1, 1, 1.20
+) 
+
+```
+
+```{=html}
+<div class="score-table-container">
+  <div class="score-table-controls">
+    <div class="score-table-tabs">
+      <button class="tbl-tab active" data-tier="all">All Tiers</button>
+      <button class="tbl-tab" data-tier="Tier 1">Tier 1</button>
+      <button class="tbl-tab" data-tier="Tier 2">Tier 2</button>
+      <button class="tbl-tab" data-tier="Tier 3">Tier 3</button>
+      <button class="tbl-tab" data-tier="Tier 4">Tier 4</button>
+    </div>
+    <div class="score-table-search">
+      <input type="text" id="tbl-search-input" placeholder="Search stakeholders...">
+    </div>
+  </div>
+
+  <div class="score-table-wrapper">
+    <table class="score-interactive-table">
+      <thead>
+        <tr>
+          <th data-sort="name" class="sort-header">Stakeholder <span class="sort-arrow"></span></th>
+          <th data-sort="lm" class="sort-header">LM <span class="sort-arrow"></span></th>
+          <th data-sort="ll" class="sort-header">LL <span class="sort-arrow"></span></th>
+          <th data-sort="rc" class="sort-header">RC <span class="sort-arrow"></span></th>
+          <th data-sort="oc" class="sort-header">OC <span class="sort-arrow"></span></th>
+          <th data-sort="ri" class="sort-header">RI <span class="sort-arrow"></span></th>
+          <th data-sort="score" class="sort-header active desc">Score <span class="sort-arrow">▼</span></th>
+          <th data-sort="tier" class="sort-header">Tier <span class="sort-arrow"></span></th>
+        </tr>
+      </thead>
+      <tbody id="tbl-body">
+        <!-- Dynamically populated -->
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<style>
+.score-table-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.score-table-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.score-table-tabs {
+  display: flex;
+  gap: 4px;
+  background: #f1f5f9;
+  padding: 3px;
+  border-radius: 6px;
+}
+
+.tbl-tab {
+  padding: 4px 10px;
+  border: none;
+  background: transparent;
+  font-size: 0.6em !important;
+  font-weight: 600;
+  color: #475569;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.tbl-tab.active {
+  background: #ffffff;
+  color: #004763;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+#tbl-search-input {
+  padding: 5px 10px;
+  font-size: 0.6em !important;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+  background: #ffffff;
+  color: #1e293b;
+  font-family: inherit;
+  width: 220px;
+  box-sizing: border-box;
+}
+
+#tbl-search-input:focus {
+  border-color: #004763;
+  box-shadow: 0 0 0 2px rgba(0,71,99,0.1);
+}
+
+.score-table-wrapper {
+  max-height: 400px;
+  overflow-y: auto;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 71, 99, 0.03);
+}
+
+.score-table-wrapper::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.score-table-wrapper::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.score-table-wrapper::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 20px;
+}
+
+.score-table-wrapper::-webkit-scrollbar-thumb:hover {
+  background-color: #94a3b8;
+}
+
+.score-interactive-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.52em !important;
+  text-align: left;
+}
+
+.score-interactive-table th {
+  position: sticky;
+  top: 0;
+  background-color: #004763 !important;
+  color: #ffffff !important;
+  font-weight: bold;
+  padding: 6px 8px !important;
+  z-index: 10;
+  cursor: pointer;
+  user-select: none;
+  border: none !important;
+  transition: background-color 0.2s;
+}
+
+.score-interactive-table th:hover {
+  background-color: #026388 !important;
+}
+
+.score-interactive-table th.active {
+  background-color: #0c4a60 !important;
+  text-decoration: underline;
+}
+
+.score-interactive-table td {
+  padding: 5px 8px !important;
+  border-bottom: 1px solid #cbd5e1 !important;
+  color: #334155;
+}
+
+.score-interactive-table tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+/* Parameter scores coloring gradients */
+.score-bg-1 { background-color: rgba(239, 246, 255, 0.1) !important; }
+.score-bg-2 { background-color: rgba(239, 246, 255, 0.3) !important; }
+.score-bg-3 { background-color: rgba(219, 234, 254, 0.5) !important; }
+.score-bg-4 { background-color: rgba(191, 219, 254, 0.7) !important; }
+.score-bg-5 { background-color: rgba(147, 197, 253, 0.9) !important; font-weight: bold; }
+
+/* Weighted score coloring gradients */
+.score-wt-1 { background-color: rgba(254, 242, 242, 0.2) !important; }
+.score-wt-2 { background-color: rgba(254, 242, 242, 0.5) !important; }
+.score-wt-3 { background-color: rgba(254, 226, 226, 0.75) !important; }
+.score-wt-4 { background-color: rgba(254, 202, 202, 0.9) !important; font-weight: bold; }
+
+/* Print support */
+@media print, .print-pdf {
+  .score-table-controls {
+    display: none !important;
+  }
+  .score-table-wrapper {
+    max-height: none !important;
+    overflow: visible !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  .score-interactive-table th {
+    position: static !important;
+    background-color: #004763 !important;
+    color: #ffffff !important;
+  }
+}
+</style>
+
+<script>
+(function() {
+  const tblData = [
+    { name: "MLF", lm: 5, ll: 3, rc: 4, oc: 4, ri: 5, score: 4.30, tier: "Tier 1" },
+    { name: "MTWARA DC", lm: 5, ll: 3, rc: 4, oc: 4, ri: 5, score: 4.30, tier: "Tier 1" },
+    { name: "MIKINDANI MC", lm: 5, ll: 3, rc: 4, oc: 4, ri: 5, score: 4.30, tier: "Tier 1" },
+    { name: "MPRU", lm: 5, ll: 3, rc: 4, oc: 4, ri: 5, score: 4.30, tier: "Tier 1" },
+    { name: "MTWARA RO", lm: 5, ll: 4, rc: 3, oc: 4, ri: 5, score: 4.30, tier: "Tier 1" },
+    { name: "TPDF", lm: 5, ll: 4, rc: 4, oc: 2, ri: 5, score: 4.30, tier: "Tier 1" },
+    { name: "SIDO", lm: 4, ll: 5, rc: 4, oc: 4, ri: 4, score: 4.20, tier: "Tier 1" },
+    { name: "PURA", lm: 5, ll: 4, rc: 4, oc: 3, ri: 4, score: 4.20, tier: "Tier 1" },
+    { name: "TFS", lm: 5, ll: 3, rc: 4, oc: 4, ri: 4, score: 4.10, tier: "Tier 1" },
+    { name: "MBREMP", lm: 5, ll: 3, rc: 3, oc: 4, ri: 5, score: 4.10, tier: "Tier 1" },
+    { name: "Cashew Board (CBT)", lm: 5, ll: 4, rc: 4, oc: 2, ri: 4, score: 4.10, tier: "Tier 1" },
+    { name: "TARI NALIENDELE", lm: 5, ll: 4, rc: 4, oc: 4, ri: 3, score: 4.10, tier: "Tier 1" },
+    { name: "NEMC", lm: 5, ll: 3, rc: 3, oc: 4, ri: 5, score: 4.10, tier: "Tier 1" },
+    { name: "RSCBWB", lm: 5, ll: 3, rc: 3, oc: 4, ri: 5, score: 4.10, tier: "Tier 1" },
+    { name: "TPA", lm: 5, ll: 3, rc: 4, oc: 2, ri: 4, score: 3.90, tier: "Tier 2" },
+    { name: "DSFA", lm: 4, ll: 3, rc: 4, oc: 4, ri: 4, score: 3.80, tier: "Tier 2" },
+    { name: "TPDC", lm: 5, ll: 3, rc: 4, oc: 2, ri: 3, score: 3.70, tier: "Tier 2" },
+    { name: "Religious Faith Leaders", lm: 3, ll: 5, rc: 3, oc: 2, ri: 5, score: 3.70, tier: "Tier 2" },
+    { name: "MAMKU", lm: 4, ll: 4, rc: 4, oc: 3, ri: 3, score: 3.70, tier: "Tier 2" },
+    { name: "TANECU", lm: 4, ll: 4, rc: 4, oc: 3, ri: 3, score: 3.70, tier: "Tier 2" },
+    { name: "FETA", lm: 4, ll: 4, rc: 3, oc: 4, ri: 3, score: 3.60, tier: "Tier 2" },
+    { name: "Police", lm: 5, ll: 3, rc: 3, oc: 2, ri: 3, score: 3.50, tier: "Tier 2" },
+    { name: "District & Local Courts", lm: 5, ll: 3, rc: 3, oc: 2, ri: 3, score: 3.50, tier: "Tier 2" },
+    { name: "Influential Fishers", lm: 2, ll: 5, rc: 3, oc: 3, ri: 5, score: 3.50, tier: "Tier 2" },
+    { name: "BEI groups", lm: 3, ll: 5, rc: 2, oc: 2, ri: 5, score: 3.50, tier: "Tier 2" },
+    { name: "TASAC", lm: 4, ll: 3, rc: 3, oc: 2, ri: 4, score: 3.40, tier: "Tier 2" },
+    { name: "IUCN", lm: 3, ll: 4, rc: 4, oc: 3, ri: 3, score: 3.40, tier: "Tier 2" },
+    { name: "TALIRI", lm: 5, ll: 3, rc: 3, oc: 3, ri: 2, score: 3.40, tier: "Tier 2" },
+    { name: "TAFIRI", lm: 5, ll: 3, rc: 1, oc: 4, ri: 3, score: 3.30, tier: "Tier 2" },
+    { name: "Media", lm: 2, ll: 4, rc: 3, oc: 2, ri: 5, score: 3.20, tier: "Tier 2" },
+    { name: "UDSM", lm: 1, ll: 3, rc: 3, oc: 5, ri: 5, score: 3.00, tier: "Tier 2" },
+    { name: "DANGOTE", lm: 1, ll: 3, rc: 5, oc: 2, ri: 4, score: 2.90, tier: "Tier 3" },
+    { name: "WWF", lm: 1, ll: 4, rc: 4, oc: 4, ri: 3, score: 2.90, tier: "Tier 3" },
+    { name: "EU", lm: 1, ll: 4, rc: 5, oc: 3, ri: 2, score: 2.80, tier: "Tier 3" },
+    { name: "SUA", lm: 1, ll: 3, rc: 3, oc: 4, ri: 4, score: 2.70, tier: "Tier 3" },
+    { name: "Fish Processors", lm: 1, ll: 5, rc: 1, oc: 2, ri: 5, score: 2.70, tier: "Tier 3" },
+    { name: "CFMAs", lm: 2, ll: 3, rc: 1, oc: 2, ri: 5, score: 2.60, tier: "Tier 3" },
+    { name: "TRADE AID", lm: 1, ll: 5, rc: 2, oc: 5, ri: 2, score: 2.60, tier: "Tier 3" },
+    { name: "Youth Groups", lm: 1, ll: 5, rc: 1, oc: 1, ri: 5, score: 2.60, tier: "Tier 3" },
+    { name: "Women's Groups", lm: 1, ll: 5, rc: 1, oc: 1, ri: 5, score: 2.60, tier: "Tier 3" },
+    { name: "Pastoralist Groups", lm: 1, ll: 2, rc: 4, oc: 1, ri: 5, score: 2.60, tier: "Tier 3" },
+    { name: "BMUs", lm: 2, ll: 3, rc: 1, oc: 1, ri: 5, score: 2.50, tier: "Tier 3" },
+    { name: "LNG Investors", lm: 1, ll: 3, rc: 3, oc: 2, ri: 4, score: 2.50, tier: "Tier 3" },
+    { name: "Fishers Cooperatives", lm: 1, ll: 3, rc: 1, oc: 3, ri: 5, score: 2.40, tier: "Tier 3" },
+    { name: "VNRCs", lm: 2, ll: 3, rc: 1, oc: 1, ri: 4, score: 2.30, tier: "Tier 3" },
+    { name: "VLCs", lm: 2, ll: 3, rc: 1, oc: 1, ri: 4, score: 2.30, tier: "Tier 3" },
+    { name: "Salt Association", lm: 1, ll: 3, rc: 1, oc: 3, ri: 4, score: 2.20, tier: "Tier 3" },
+    { name: "1 ACRE", lm: 1, ll: 3, rc: 4, oc: 3, ri: 1, score: 2.20, tier: "Tier 3" },
+    { name: "MWANI", lm: 1, ll: 3, rc: 3, oc: 3, ri: 2, score: 2.20, tier: "Tier 3" },
+    { name: "CRDB", lm: 1, ll: 4, rc: 4, oc: 1, ri: 1, score: 2.20, tier: "Tier 3" },
+    { name: "AFO", lm: 1, ll: 3, rc: 3, oc: 4, ri: 1, score: 2.10, tier: "Tier 3" },
+    { name: "ASUTA", lm: 1, ll: 3, rc: 3, oc: 4, ri: 1, score: 2.10, tier: "Tier 3" },
+    { name: "WCS", lm: 1, ll: 3, rc: 3, oc: 4, ri: 1, score: 2.10, tier: "Tier 3" },
+    { name: "MSOWAPU", lm: 1, ll: 4, rc: 3, oc: 2, ri: 1, score: 2.10, tier: "Tier 3" },
+    { name: "Kilimo Trust", lm: 1, ll: 3, rc: 3, oc: 3, ri: 1, score: 2.00, tier: "Tier 3" },
+    { name: "NMB", lm: 1, ll: 4, rc: 3, oc: 1, ri: 1, score: 2.00, tier: "Tier 3" },
+    { name: "TADB", lm: 1, ll: 4, rc: 3, oc: 1, ri: 1, score: 2.00, tier: "Tier 3" },
+    { name: "TNC", lm: 1, ll: 1, rc: 4, oc: 4, ri: 1, score: 1.90, tier: "Tier 4" },
+    { name: "WFP", lm: 1, ll: 2, rc: 3, oc: 4, ri: 1, score: 1.90, tier: "Tier 4" },
+    { name: "Kiwanda cha Korosho", lm: 1, ll: 2, rc: 2, oc: 1, ri: 2, score: 1.60, tier: "Tier 4" },
+    { name: "National Museum", lm: 1, ll: 1, rc: 3, oc: 2, ri: 1, score: 1.50, tier: "Tier 4" },
+    { name: "TWCC", lm: 1, ll: 2, rc: 2, oc: 1, ri: 1, score: 1.40, tier: "Tier 4" },
+    { name: "TNCC", lm: 1, ll: 2, rc: 2, oc: 1, ri: 1, score: 1.40, tier: "Tier 4" },
+    { name: "LANGO", lm: 1, ll: 2, rc: 2, oc: 1, ri: 1, score: 1.40, tier: "Tier 4" },
+    { name: "ECO2", lm: 1, ll: 2, rc: 1, oc: 2, ri: 1, score: 1.30, tier: "Tier 4" },
+    { name: "Chimbende Enterprises", lm: 1, ll: 2, rc: 1, oc: 2, ri: 1, score: 1.30, tier: "Tier 4" },
+    { name: "Ashraf Company", lm: 1, ll: 2, rc: 1, oc: 2, ri: 1, score: 1.30, tier: "Tier 4" },
+    { name: "Alfa Crust", lm: 1, ll: 2, rc: 1, oc: 2, ri: 1, score: 1.30, tier: "Tier 4" },
+    { name: "Kiwanda cha Nondo", lm: 1, ll: 1, rc: 2, oc: 1, ri: 1, score: 1.20, tier: "Tier 4" }
+  ];
+
+  let activeTier = "all";
+  let searchFilter = "";
+  let sortColumn = "score";
+  let sortDirection = "desc";
+
+  function initInteractiveTable() {
+    const container = document.querySelector('.score-table-container');
+    if (!container) return;
+
+    const tbody = container.querySelector('#tbl-body');
+    const searchInput = container.querySelector('#tbl-search-input');
+    const tabs = container.querySelectorAll('.tbl-tab');
+    const headers = container.querySelectorAll('.sort-header');
+
+    function renderTable() {
+      // 1. Filter Data
+      let data = tblData.filter(s => {
+        const matchesTier = activeTier === "all" || s.tier === activeTier;
+        const matchesSearch = s.name.toLowerCase().includes(searchFilter);
+        return matchesTier && matchesSearch;
+      });
+
+      // 2. Sort Data
+      data.sort((a, b) => {
+        let valA = a[sortColumn];
+        let valB = b[sortColumn];
+
+        if (typeof valA === 'string') {
+          return sortDirection === 'asc' 
+            ? valA.localeCompare(valB) 
+            : valB.localeCompare(valA);
+        } else {
+          return sortDirection === 'asc' 
+            ? valA - valB 
+            : valB - valA;
+        }
+      });
+
+      // 3. Render HTML
+      tbody.innerHTML = '';
+      
+      if (data.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="8" style="text-align:center; color:#94a3b8; padding:20px !important;">No matching stakeholders found.</td></tr>`;
+        return;
+      }
+
+      data.forEach(s => {
+        const tr = document.createElement('tr');
+        
+        // Color classes for variables
+        const lmClass = `score-bg-${s.lm}`;
+        const llClass = `score-bg-${s.ll}`;
+        const rcClass = `score-bg-${s.rc}`;
+        const ocClass = `score-bg-${s.oc}`;
+        const riClass = `score-bg-${s.ri}`;
+        
+        // Color classes for weighted score
+        let wtClass = "score-wt-1";
+        if (s.score >= 4.0) wtClass = "score-wt-4";
+        else if (s.score >= 3.0) wtClass = "score-wt-3";
+        else if (s.score >= 2.0) wtClass = "score-wt-2";
+
+        const tierBadgeClass = s.tier.toLowerCase().replace(" ", "-");
+
+        tr.innerHTML = `
+          <td style="font-weight: 600; color: #1e293b;">${s.name}</td>
+          <td class="${lmClass}" style="text-align: center;">${s.lm}</td>
+          <td class="${llClass}" style="text-align: center;">${s.ll}</td>
+          <td class="${rcClass}" style="text-align: center;">${s.rc}</td>
+          <td class="${ocClass}" style="text-align: center;">${s.oc}</td>
+          <td class="${riClass}" style="text-align: center;">${s.ri}</td>
+          <td class="${wtClass}" style="text-align: center; font-weight: 700; color: #004763;">${s.score.toFixed(2)}</td>
+          <td><span class="tier-badge ${tierBadgeClass}" style="margin: 0; font-size: 0.9em; padding: 1px 4px; display: inline-block;">${s.tier}</span></td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    // Header sort events
+    headers.forEach(th => {
+      th.addEventListener('click', () => {
+        const col = th.getAttribute('data-sort');
+        
+        if (sortColumn === col) {
+          sortDirection = sortDirection === 'desc' ? 'asc' : 'desc';
+        } else {
+          sortColumn = col;
+          sortDirection = 'desc'; // Default to desc for new sorts
+        }
+
+        // Update active class on headers
+        headers.forEach(h => {
+          h.classList.remove('active', 'asc', 'desc');
+          const arrow = h.querySelector('.sort-arrow');
+          if (arrow) arrow.textContent = '';
+        });
+
+        th.classList.add('active', sortDirection);
+        const arrow = th.querySelector('.sort-arrow');
+        if (arrow) arrow.textContent = sortDirection === 'desc' ? ' ▼' : ' ▲';
+
+        renderTable();
+      });
+    });
+
+    // Tab filter events
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        activeTier = tab.getAttribute('data-tier');
+        renderTable();
+      });
+    });
+
+    // Search filter event
+    if (searchInput) {
+      searchInput.addEventListener('input', (e) => {
+        searchFilter = (e.target.value || '').toLowerCase().trim();
+        renderTable();
+      });
+    }
+
+    // Initial render
+    renderTable();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initInteractiveTable);
+  } else {
+    initInteractiveTable();
+  }
+})();
+</script>
+```
+
+
+
+## Stakeholder Power and Influence
+
+```{=html}
+<div class="stakeholder-explorer">
+  <div class="explorer-chart-area">
+    <div class="chart-wrapper">
+      <svg id="stakeholder-svg" viewBox="0 0 550 420"></svg>
+    </div>
+  </div>
+  
+  <div class="explorer-detail-area">
+    <div class="search-and-filter">
+      <input type="text" id="stakeholder-search" placeholder="Search stakeholders...">
+    </div>
+    
+    <div id="stakeholder-detail-card" class="detail-card empty">
+      <div class="card-empty-state">
+        <div class="card-empty-icon">🤝</div>
+        <p>Click or hover over a stakeholder point on the chart to view details and recommended engagement strategy.</p>
+      </div>
+    </div>
+    
+    <div class="legend-filter">
+      <div class="legend-title">Filter Tiers:</div>
+      <div class="legend-items">
+        <div class="legend-item active" data-tier="Tier 1">
+          <span class="legend-marker marker-t1">●</span> Tier 1
+        </div>
+        <div class="legend-item active" data-tier="Tier 2">
+          <span class="legend-marker marker-t2">▲</span> Tier 2
+        </div>
+        <div class="legend-item active" data-tier="Tier 3">
+          <span class="legend-marker marker-t3">■</span> Tier 3
+        </div>
+        <div class="legend-item active" data-tier="Tier 4">
+          <span class="legend-marker marker-t4">◆</span> Tier 4
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+.stakeholder-explorer {
+  display: flex;
+  gap: 20px;
+  height: 480px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.explorer-chart-area {
+  flex: 1.3;
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 10px 25px -5px rgba(0,71,99,0.02);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chart-wrapper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.explorer-detail-area {
+  flex: 0.7;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+}
+
+.search-and-filter {
+  position: relative;
+}
+
+#stakeholder-search {
+  width: 100%;
+  padding: 6px 12px 6px 12px;
+  font-size: 0.65em !important;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+  box-sizing: border-box;
+  background: #ffffff;
+  color: #1e293b;
+}
+
+#stakeholder-search:focus {
+  border-color: #004763;
+  box-shadow: 0 0 0 2px rgba(0,71,99,0.1);
+}
+
+.detail-card {
+  flex-grow: 1;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 14px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+}
+
+.detail-card.empty {
+  justify-content: center;
+  align-items: center;
+  color: #94a3b8;
+  text-align: center;
+}
+
+.card-empty-icon {
+  font-size: 2em;
+  margin-bottom: 6px;
+  opacity: 0.7;
+}
+
+.card-empty-state p {
+  font-size: 0.6em;
+  line-height: 1.4;
+  margin: 0;
+  max-width: 180px;
+}
+
+.detail-card-header {
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 6px;
+  margin-bottom: 4px;
+}
+
+.detail-card-name {
+  font-size: 0.75em !important;
+  font-weight: 700 !important;
+  color: #004763 !important;
+  margin: 0 0 4px 0 !important;
+  line-height: 1.2;
+}
+
+.detail-card-scores {
+  display: flex;
+  gap: 12px;
+  font-size: 0.55em;
+  color: #475569;
+  font-weight: 600;
+}
+
+.detail-card-scores span {
+  color: #004763;
+  font-weight: 700;
+}
+
+.detail-card-strategy {
+  font-size: 0.55em;
+  color: #334155;
+  line-height: 1.4;
+}
+
+.detail-card-strategy strong {
+  color: #0f766e;
+  text-transform: uppercase;
+  font-size: 0.95em;
+  display: block;
+  margin-bottom: 3px;
+}
+
+.legend-filter {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.legend-title {
+  font-size: 0.55em;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #64748b;
+  margin-bottom: 6px;
+  letter-spacing: 0.05em;
+}
+
+.legend-items {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.legend-item {
+  font-size: 0.6em;
+  font-weight: 600;
+  color: #94a3b8;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  border: 1px solid transparent;
+  transition: all 0.2s;
+  background: transparent;
+}
+
+.legend-item:hover {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.legend-item.active {
+  color: #1e293b;
+}
+
+.legend-marker {
+  font-size: 1.1em;
+}
+
+.marker-t1 { color: #004763; }
+.marker-t2 { color: #0f766e; }
+.marker-t3 { color: #f59e0b; }
+.marker-t4 { color: #64748b; }
+
+/* SVG Styles */
+#stakeholder-svg text {
+  font-family: inherit;
+  user-select: none;
+}
+
+.grid-line {
+  stroke: #f1f5f9;
+  stroke-width: 1.5;
+}
+
+.threshold-line {
+  stroke: #94a3b8;
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+}
+
+.quadrant-label {
+  font-size: 8.5px;
+  font-weight: bold;
+  fill: #94a3b8;
+  font-style: italic;
+  pointer-events: none;
+}
+
+.axis-label {
+  font-size: 9.5px;
+  font-weight: bold;
+  fill: #475569;
+}
+
+.tick-label {
+  font-size: 9px;
+  fill: #94a3b8;
+  font-weight: 600;
+}
+
+.stakeholder-dot {
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.stakeholder-dot:hover {
+  filter: drop-shadow(0 2px 5px rgba(0,0,0,0.25));
+}
+
+.stakeholder-dot.dimmed {
+  opacity: 0.12 !important;
+}
+
+.stakeholder-dot.highlighted {
+  opacity: 1 !important;
+  stroke: #1e293b !important;
+  stroke-width: 1.5px !important;
+}
+
+.dot-label {
+  font-size: 7.5px;
+  fill: #334155;
+  font-weight: bold;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+
+.dot-label.dimmed {
+  opacity: 0.15;
+}
+
+/* Print view */
+@media print, .print-pdf {
+  .stakeholder-explorer {
+    display: block !important;
+    height: auto !important;
+  }
+  .explorer-chart-area {
+    width: 100% !important;
+    height: 450px !important;
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    margin-bottom: 20px !important;
+  }
+  .explorer-detail-area {
+    display: none !important;
+  }
+  .dot-label {
+    opacity: 1 !important;
+  }
+}
+</style>
+
+<script>
+(function() {
+  const rawStakeholders = [
+    { name: "MLF", lm: 5, score: 4.30 },
+    { name: "MTWARA DC", lm: 5, score: 4.30 },
+    { name: "MIKINDANI MC", lm: 5, score: 4.30 },
+    { name: "MPRU", lm: 5, score: 4.30 },
+    { name: "MTWARA RO", lm: 5, score: 4.30 },
+    { name: "TPDF", lm: 5, score: 4.30 },
+    { name: "SIDO", lm: 4, score: 4.20 },
+    { name: "PURA", lm: 5, score: 4.20 },
+    { name: "TFS", lm: 5, score: 4.10 },
+    { name: "MBREMP", lm: 5, score: 4.10 },
+    { name: "Cashew Board (CBT)", lm: 5, score: 4.10 },
+    { name: "TARI NALIENDELE", lm: 5, score: 4.10 },
+    { name: "NEMC", lm: 5, score: 4.10 },
+    { name: "RSCBWB", lm: 5, score: 4.10 },
+    { name: "TPA", lm: 5, score: 3.90 },
+    { name: "DSFA", lm: 4, score: 3.80 },
+    { name: "TPDC", lm: 5, score: 3.70 },
+    { name: "Religious Faith Leaders", lm: 3, score: 3.70 },
+    { name: "MAMKU", lm: 4, score: 3.70 },
+    { name: "TANECU", lm: 4, score: 3.70 },
+    { name: "FETA", lm: 4, score: 3.60 },
+    { name: "Police", lm: 5, score: 3.50 },
+    { name: "District & Local Courts", lm: 5, score: 3.50 },
+    { name: "Influential Fishers", lm: 2, score: 3.50 },
+    { name: "BEI groups", lm: 3, score: 3.50 },
+    { name: "TASAC", lm: 4, score: 3.40 },
+    { name: "IUCN", lm: 3, score: 3.40 },
+    { name: "TALIRI", lm: 5, score: 3.40 },
+    { name: "TAFIRI", lm: 5, score: 3.30 },
+    { name: "Media", lm: 2, score: 3.20 },
+    { name: "UDSM", lm: 1, score: 3.00 },
+    { name: "DANGOTE", lm: 1, score: 2.90 },
+    { name: "WWF", lm: 1, score: 2.90 },
+    { name: "EU", lm: 1, score: 2.80 },
+    { name: "SUA", lm: 1, score: 2.70 },
+    { name: "Fish Processors", lm: 1, score: 2.70 },
+    { name: "CFMAs", lm: 2, score: 2.60 },
+    { name: "TRADE AID", lm: 1, score: 2.60 },
+    { name: "Youth Groups", lm: 1, score: 2.60 },
+    { name: "Women's Groups", lm: 1, score: 2.60 },
+    { name: "Pastoralist Groups", lm: 1, score: 2.60 },
+    { name: "BMUs", lm: 2, score: 2.50 },
+    { name: "LNG Investors", lm: 1, score: 2.50 },
+    { name: "Fishers Cooperatives", lm: 1, score: 2.40 },
+    { name: "VNRCs", lm: 2, score: 2.30 },
+    { name: "VLCs", lm: 2, score: 2.30 },
+    { name: "Salt Association", lm: 1, score: 2.20 },
+    { name: "1 ACRE", lm: 1, score: 2.20 },
+    { name: "MWANI", lm: 1, score: 2.20 },
+    { name: "CRDB", lm: 1, score: 2.20 },
+    { name: "AFO", lm: 1, score: 2.10 },
+    { name: "ASUTA", lm: 1, score: 2.10 },
+    { name: "WCS", lm: 1, score: 2.10 },
+    { name: "MSOWAPU", lm: 1, score: 2.10 },
+    { name: "Kilimo Trust", lm: 1, score: 2.00 },
+    { name: "NMB", lm: 1, score: 2.00 },
+    { name: "TADB", lm: 1, score: 2.00 },
+    { name: "TNC", lm: 1, score: 1.90 },
+    { name: "WFP", lm: 1, score: 1.90 },
+    { name: "Kiwanda cha Korosho", lm: 1, score: 1.60 },
+    { name: "National Museum", lm: 1, score: 1.50 },
+    { name: "TWCC", lm: 1, score: 1.40 },
+    { name: "TNCC", lm: 1, score: 1.40 },
+    { name: "LANGO", lm: 1, score: 1.40 },
+    { name: "ECO2", lm: 1, score: 1.30 },
+    { name: "Chimbende Enterprises", lm: 1, score: 1.30 },
+    { name: "Ashraf Company", lm: 1, score: 1.30 },
+    { name: "Alfa Crust", lm: 1, score: 1.30 },
+    { name: "Kiwanda cha Nondo", lm: 1, score: 1.20 }
+  ];
+
+  const strategies = {
+    "Tier 1": {
+      desc: "Core governance stakeholders with the legal mandate and high influence to drive seascape policy.",
+      act: "Direct, mandatory executive decision-making. Collaborate on regional steering committees. Joint planning and target alignment."
+    },
+    "Tier 2": {
+      desc: "Strategic partners with high legal authority and moderate to high local influence.",
+      act: "Collaborate closely on technical and field implementation. Establish shared operational plans and joint monitoring frameworks."
+    },
+    "Tier 3": {
+      desc: "Active participants who represent the local community, civil society, or primary financial/credit providers.",
+      act: "Consult regularly to maintain social license and co-management. Support community-based livelihood programs and training."
+    },
+    "Tier 4": {
+      desc: "Peripheral observers who should be kept informed but require less direct collaboration.",
+      act: "Monitor and inform via newsletters and public forums. Ensure awareness of seascape regulations and community updates."
+    }
+  };
+
+  // Reproducible jitter algorithm mirroring R's set.seed(125) and runif
+  let seed = 125;
+  function random() {
+    let x = Math.sin(seed++) * 10000;
+    return x - Math.floor(x);
+  }
+
+  const processedData = rawStakeholders.map((s) => {
+    const jitter = random() * 0.4 - 0.2; // Jitter between -0.2 and 0.2
+    const lmScaled = ((s.lm - 1) / (5 - 1)) * 4 + 1 + jitter;
+    const scoreScaled = ((s.score - 1.2) / (4.3 - 1.2)) * 4 + 1;
+    
+    let tier = "Tier 4";
+    if (s.score >= 4.0) tier = "Tier 1";
+    else if (s.score >= 3.0) tier = "Tier 2";
+    else if (s.score >= 2.0) tier = "Tier 3";
+    
+    return {
+      name: s.name,
+      rawLm: s.lm,
+      rawScore: s.score,
+      x: lmScaled,
+      y: scoreScaled,
+      tier: tier
+    };
+  });
+
+  const paddingLeft = 50;
+  const paddingRight = 20;
+  const paddingTop = 25;
+  const paddingBottom = 40;
+  const svgWidth = 550;
+  const svgHeight = 420;
+
+  function scaleX(val) {
+    return paddingLeft + ((val - 1) / (5.5 - 1)) * (svgWidth - paddingLeft - paddingRight);
+  }
+
+  function scaleY(val) {
+    return svgHeight - paddingBottom - ((val - 1) / (5 - 1)) * (svgHeight - paddingTop - paddingBottom);
+  }
+
+  let activeTiers = { "Tier 1": true, "Tier 2": true, "Tier 3": true, "Tier 4": true };
+  let selectedStakeholder = null;
+  let searchFilter = "";
+
+  function initExplorer() {
+    const explorer = document.querySelector('.stakeholder-explorer');
+    if (!explorer) return;
+
+    const searchInput = explorer.querySelector('#stakeholder-search');
+    const legendItems = explorer.querySelectorAll('.legend-item');
+    const detailCard = explorer.querySelector('#stakeholder-detail-card');
+
+    function resetDetailCard() {
+      detailCard.innerHTML = `
+        <div class="card-empty-state">
+          <div class="card-empty-icon">🤝</div>
+          <p>Click or hover over a stakeholder point on the chart to view details and recommended engagement strategy.</p>
+        </div>
+      `;
+      detailCard.classList.add('empty');
+    }
+
+    function showDetailCard(s) {
+      const tierClass = s.tier.toLowerCase().replace(" ", "-");
+      const strat = strategies[s.tier];
+      
+      detailCard.innerHTML = `
+        <div class="detail-card-header">
+          <h4 class="detail-card-name">${s.name.replace('\n', ' ')}</h4>
+          <div class="detail-card-scores">
+            <div>Tier: <span class="tier-badge ${tierClass}" style="margin:0; font-size:0.9em; padding: 1px 4px;">${s.tier}</span></div>
+            <div>Power: <span>${s.rawLm}/5</span></div>
+            <div>Influence: <span>${s.rawScore.toFixed(2)}/5</span></div>
+          </div>
+        </div>
+        <div class="detail-card-strategy">
+          <strong>Strategic Position</strong>
+          <p style="margin: 0 0 6px 0;">${strat.desc}</p>
+          <strong>Engagement Strategy</strong>
+          <p style="margin: 0;">${strat.act}</p>
+        </div>
+      `;
+      detailCard.classList.remove('empty');
+    }
+
+    function drawChart() {
+      const svg = explorer.querySelector('#stakeholder-svg');
+      if (!svg) return;
+      svg.innerHTML = ''; 
+
+      // 1. Draw Gridlines
+      for (let x = 1; x <= 5; x++) {
+        const sx = scaleX(x);
+        const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+        line.setAttribute('x1', sx);
+        line.setAttribute('y1', scaleY(1));
+        line.setAttribute('x2', sx);
+        line.setAttribute('y2', scaleY(5));
+        line.setAttribute('class', 'grid-line');
+        svg.appendChild(line);
+
+        const text = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+        text.setAttribute('x', sx);
+        text.setAttribute('y', svgHeight - paddingBottom + 15);
+        text.setAttribute('text-anchor', 'middle');
+        text.setAttribute('class', 'tick-label');
+        text.textContent = x;
+        svg.appendChild(text);
+      }
+      
+      // Draw gridline for 5.5
+      const sxMax = scaleX(5.5);
+      const lineMax = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+      lineMax.setAttribute('x1', sxMax);
+      lineMax.setAttribute('y1', scaleY(1));
+      lineMax.setAttribute('x2', sxMax);
+      lineMax.setAttribute('y2', scaleY(5));
+      lineMax.setAttribute('class', 'grid-line');
+      svg.appendChild(lineMax);
+
+      const textMax = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      textMax.setAttribute('x', sxMax);
+      textMax.setAttribute('y', svgHeight - paddingBottom + 15);
+      textMax.setAttribute('text-anchor', 'middle');
+      textMax.setAttribute('class', 'tick-label');
+      textMax.textContent = '5.5';
+      svg.appendChild(textMax);
+
+      for (let y = 1; y <= 5; y++) {
+        const sy = scaleY(y);
+        const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+        line.setAttribute('x1', scaleX(1));
+        line.setAttribute('y1', sy);
+        line.setAttribute('x2', scaleX(5.5));
+        line.setAttribute('y2', sy);
+        line.setAttribute('class', 'grid-line');
+        svg.appendChild(line);
+
+        const text = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+        text.setAttribute('x', paddingLeft - 10);
+        text.setAttribute('y', sy + 3);
+        text.setAttribute('text-anchor', 'end');
+        text.setAttribute('class', 'tick-label');
+        text.textContent = y;
+        svg.appendChild(text);
+      }
+
+      // 2. Draw Threshold Lines
+      const vLine = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+      vLine.setAttribute('x1', scaleX(3));
+      vLine.setAttribute('y1', scaleY(1));
+      vLine.setAttribute('x2', scaleX(3));
+      vLine.setAttribute('y2', scaleY(5));
+      vLine.setAttribute('class', 'threshold-line');
+      svg.appendChild(vLine);
+
+      const hLine = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+      hLine.setAttribute('x1', scaleX(1));
+      hLine.setAttribute('y1', scaleY(3));
+      hLine.setAttribute('x2', scaleX(5.5));
+      hLine.setAttribute('y2', scaleY(3));
+      hLine.setAttribute('class', 'threshold-line');
+      svg.appendChild(hLine);
+
+      // 3. Draw Axis Titles
+      const xLabel = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      xLabel.setAttribute('x', paddingLeft + (svgWidth - paddingLeft - paddingRight) / 2);
+      xLabel.setAttribute('y', svgHeight - 8);
+      xLabel.setAttribute('text-anchor', 'middle');
+      xLabel.setAttribute('class', 'axis-label');
+      xLabel.textContent = 'Power (Legal Mandate Score)';
+      svg.appendChild(xLabel);
+
+      const yLabel = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      yLabel.setAttribute('x', 12);
+      yLabel.setAttribute('y', paddingTop + (svgHeight - paddingTop - paddingBottom) / 2);
+      yLabel.setAttribute('text-anchor', 'middle');
+      yLabel.setAttribute('class', 'axis-label');
+      yLabel.setAttribute('transform', `rotate(-90, 12, ${paddingTop + (svgHeight - paddingTop - paddingBottom) / 2})`);
+      yLabel.textContent = 'Influence (Overall Weighted Score)';
+      svg.appendChild(yLabel);
+
+      // 4. Draw Quadrant Titles
+      const quads = [
+        { text: 'Strategic Advocates', x: scaleX(2.0), y: scaleY(4.8) },
+        { text: 'Key Players (Engine Room)', x: scaleX(4.25), y: scaleY(4.8) },
+        { text: 'Peripheral Observers', x: scaleX(2.0), y: scaleY(1.2) },
+        { text: 'Context Setters', x: scaleX(4.25), y: scaleY(1.2) }
+      ];
+      quads.forEach(q => {
+        const txt = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+        txt.setAttribute('x', q.x);
+        txt.setAttribute('y', q.y);
+        txt.setAttribute('text-anchor', 'middle');
+        txt.setAttribute('class', 'quadrant-label');
+        txt.textContent = q.text;
+        svg.appendChild(txt);
+      });
+
+      // 5. Draw Dots and Labels
+      processedData.forEach(s => {
+        if (!activeTiers[s.tier]) return;
+
+        const sx = scaleX(s.x);
+        const sy = scaleY(s.y);
+
+        const colors = {
+          'Tier 1': '#004763',
+          'Tier 2': '#0f766e',
+          'Tier 3': '#f59e0b',
+          'Tier 4': '#64748b'
+        };
+        const fill = colors[s.tier];
+
+        const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+        g.setAttribute('class', 'stakeholder-dot');
+        g.setAttribute('data-name', s.name.toLowerCase());
+        g.setAttribute('data-tier', s.tier);
+        g.style.opacity = '0.85';
+
+        // Apply searches
+        const matchesSearch = searchFilter === "" || s.name.toLowerCase().includes(searchFilter);
+        if (!matchesSearch) {
+          g.classList.add('dimmed');
+        }
+
+        if (selectedStakeholder && selectedStakeholder.name === s.name) {
+          g.classList.add('highlighted');
+        }
+
+        let shape;
+        if (s.tier === 'Tier 1') {
+          shape = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+          shape.setAttribute('cx', sx);
+          shape.setAttribute('cy', sy);
+          shape.setAttribute('r', 5.5);
+          shape.setAttribute('fill', fill);
+          shape.setAttribute('stroke', '#ffffff');
+          shape.setAttribute('stroke-width', '1');
+        } else if (s.tier === 'Tier 2') {
+          shape = document.createElementNS('http://www.w3.org/2000/svg', 'polygon');
+          shape.setAttribute('points', `${sx},${sy-5.5} ${sx-5.5},${sy+4.5} ${sx+5.5},${sy+4.5}`);
+          shape.setAttribute('fill', fill);
+          shape.setAttribute('stroke', '#ffffff');
+          shape.setAttribute('stroke-width', '1');
+        } else if (s.tier === 'Tier 3') {
+          shape = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+          shape.setAttribute('x', sx - 4.5);
+          shape.setAttribute('y', sy - 4.5);
+          shape.setAttribute('width', 9);
+          shape.setAttribute('height', 9);
+          shape.setAttribute('fill', fill);
+          shape.setAttribute('stroke', '#ffffff');
+          shape.setAttribute('stroke-width', '1');
+        } else {
+          shape = document.createElementNS('http://www.w3.org/2000/svg', 'polygon');
+          shape.setAttribute('points', `${sx},${sy-6} ${sx+5},${sy} ${sx},${sy+6} ${sx-5},${sy}`);
+          shape.setAttribute('fill', fill);
+          shape.setAttribute('stroke', '#ffffff');
+          shape.setAttribute('stroke-width', '1');
+        }
+
+        g.appendChild(shape);
+        svg.appendChild(g);
+
+        // Labels mapping: show Tier 1 and top Tier 2 by default, or if highlighted/searched
+        const isCoreOrStrategic = s.tier === 'Tier 1' || (s.tier === 'Tier 2' && s.rawScore >= 3.6);
+        const label = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+        label.setAttribute('x', sx + 7);
+        label.setAttribute('y', sy + 3);
+        label.setAttribute('class', 'dot-label');
+        label.textContent = s.name.replace('\n', ' ');
+
+        const labelVisible = matchesSearch && (isCoreOrStrategic || (selectedStakeholder && selectedStakeholder.name === s.name) || (searchFilter !== "" && s.name.toLowerCase().includes(searchFilter)));
+        label.style.opacity = labelVisible ? '1' : '0';
+        label.setAttribute('data-name-label', s.name.toLowerCase());
+        if (!matchesSearch) {
+          label.classList.add('dimmed');
+        }
+        svg.appendChild(label);
+
+        // Event hooks
+        g.addEventListener('mouseenter', () => {
+          svg.querySelectorAll('.stakeholder-dot').forEach(dot => {
+            if (dot !== g) dot.classList.add('dimmed');
+          });
+          g.classList.remove('dimmed');
+          g.classList.add('highlighted');
+
+          svg.querySelectorAll('.dot-label').forEach(lbl => {
+            if (lbl.getAttribute('data-name-label') === s.name.toLowerCase()) {
+              lbl.style.opacity = '1';
+              lbl.classList.remove('dimmed');
+            } else {
+              lbl.style.opacity = '0';
+            }
+          });
+
+          showDetailCard(s);
+        });
+
+        g.addEventListener('mouseleave', () => {
+          svg.querySelectorAll('.stakeholder-dot').forEach(dot => {
+            dot.classList.remove('dimmed', 'highlighted');
+          });
+          
+          // Restore search filter dimming
+          if (searchFilter !== "") {
+            svg.querySelectorAll('.stakeholder-dot').forEach(dot => {
+              const name = dot.getAttribute('data-name');
+              if (!name.includes(searchFilter)) dot.classList.add('dimmed');
+            });
+          }
+
+          // Restore normal label visibilities
+          svg.querySelectorAll('.dot-label').forEach(lbl => {
+            const lblName = lbl.getAttribute('data-name-label');
+            const item = processedData.find(d => d.name.toLowerCase() === lblName);
+            const isCore = item.tier === 'Tier 1' || (item.tier === 'Tier 2' && item.rawScore >= 3.6);
+            const isSelected = selectedStakeholder && selectedStakeholder.name.toLowerCase() === lblName;
+            const matchesQuery = searchFilter !== "" && lblName.includes(searchFilter);
+            
+            const visible = (isCore || isSelected || matchesQuery) && (searchFilter === "" || matchesQuery);
+            lbl.style.opacity = visible ? '1' : '0';
+            
+            if (searchFilter !== "" && !matchesQuery) {
+              lbl.classList.add('dimmed');
+            } else {
+              lbl.classList.remove('dimmed');
+            }
+          });
+
+          if (selectedStakeholder) {
+            showDetailCard(selectedStakeholder);
+          } else {
+            resetDetailCard();
+          }
+        });
+
+        g.addEventListener('click', () => {
+          selectedStakeholder = s;
+          svg.querySelectorAll('.stakeholder-dot').forEach(dot => {
+            dot.classList.remove('highlighted');
+          });
+          g.classList.add('highlighted');
+          showDetailCard(s);
+        });
+      });
+    }
+
+    // Legend Click hooks
+    legendItems.forEach(item => {
+      item.addEventListener('click', () => {
+        const tier = item.getAttribute('data-tier');
+        activeTiers[tier] = !activeTiers[tier];
+        item.classList.toggle('active', activeTiers[tier]);
+        if (selectedStakeholder && selectedStakeholder.tier === tier && !activeTiers[tier]) {
+          selectedStakeholder = null;
+          resetDetailCard();
+        }
+        drawChart();
+      });
+    });
+
+    // Search input hooks
+    if (searchInput) {
+      searchInput.addEventListener('input', (e) => {
+        searchFilter = (e.target.value || '').toLowerCase().trim();
+        drawChart();
+      });
+    }
+
+    // Initial render
+    drawChart();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initExplorer);
+  } else {
+    initExplorer();
+  }
+})();
+</script>
+```
+
+# STRATEGIC FRAMEWORK {background-image="IUCN_logo.png" background-size="35%" background-position="center" background-repeat="no-repeat" background-opacity="0.08"}
+
+::: {.highlight-box}
+[Conceptual Process]{.box-title}
+$$\text{Estuary Health} \propto f(\text{Flows} + \text{Zoning} + \text{Coordinated Patrols})$$
+*Estuary and marine health is direct function of upstream river basin management, spatial zoning, and harmonized enforcement.*
+:::
+
+## Pillar I: Seascape Processes
+Focuses on operational routines, coordinated governance, and joint planning across sectors.
+
+```{=html}
+<div class="processes-explorer">
+  <div class="processes-list">
+    <div class="process-item active" data-process="1">
+      <div class="process-num">01</div>
+      <div class="process-info">
+        <h3>Enabling Governance</h3>
+        <p>The Multi-Stakeholder Forum (M-SSF) acts as a coordination layer under the Regional Commissioner to align district and sector plans.</p>
+      </div>
+      <div class="process-details-data" style="display:none;">
+        <div class="proc-detail-section">
+          <strong>Key Action Items:</strong>
+          <ul>
+            <li>Activate Multi-Stakeholder Forum Secretariat for coordination</li>
+            <li>Establish sector alignment mechanisms across district councils</li>
+            <li>Resolve spatial conflicts (conservation vs. natural gas/industrial infrastructure)</li>
+          </ul>
+        </div>
+        <div class="proc-detail-section" style="margin-top: 10px;">
+          <strong>Lead Agency:</strong> Mtwara Regional Commissioner's Secretariat.
+        </div>
+      </div>
+    </div>
+    
+    <div class="process-item" data-process="2">
+      <div class="process-num">02</div>
+      <div class="process-info">
+        <h3>Multi-Level Engagement</h3>
+        <p>Vertical integration from village committees (BMUs, VLCs) to national regulatory ministries.</p>
+      </div>
+      <div class="process-details-data" style="display:none;">
+        <div class="proc-detail-section">
+          <strong>Key Action Items:</strong>
+          <ul>
+            <li>Build Beach Management Unit (BMU) enforcement capacity</li>
+            <li>Harmonize Collaborative Fisheries Management Areas (CFMAs)</li>
+            <li>Link village development plans directly to national sector budgets</li>
+          </ul>
+        </div>
+        <div class="proc-detail-section" style="margin-top: 10px;">
+          <strong>Target Institutions:</strong> BMUs, CFMAs, District Councils, sector ministries.
+        </div>
+      </div>
+    </div>
+    
+    <div class="process-item" data-process="3">
+      <div class="process-num">03</div>
+      <div class="process-info">
+        <h3>Ecosystem-Based Management (EBM)</h3>
+        <p>Managing the landscape from coral reefs to terrestrial catchments as one interconnected system.</p>
+      </div>
+      <div class="process-details-data" style="display:none;">
+        <div class="proc-detail-section">
+          <strong>Key Action Items:</strong>
+          <ul>
+            <li>Map benthic habitat connectivity (mangroves, coral reefs, seagrass)</li>
+            <li>Control terrestrial siltation from Ruvuma river inputs</li>
+            <li>Enforce minimum fish biomass thresholds (>2 individuals/100m²)</li>
+          </ul>
+        </div>
+        <div class="proc-detail-section" style="margin-top: 10px;">
+          <strong>Technical Scope:</strong> Watershed, coastline, and offshore benthic corridors.
+        </div>
+      </div>
+    </div>
+    
+    <div class="process-item" data-process="4">
+      <div class="process-num">04</div>
+      <div class="process-info">
+        <h3>Transboundary Dialogues</h3>
+        <p>Institutionalizing bilateral governance pathways with Mozambique.</p>
+      </div>
+      <div class="process-details-data" style="display:none;">
+        <div class="proc-detail-section">
+          <strong>Key Action Items:</strong>
+          <ul>
+            <li>Establish joint marine border patrols and info sharing</li>
+            <li>Create reciprocal ecosystem monitoring (e.g. Cabo Delgado & Mtwara)</li>
+            <li>Harmonize cross-border artisanal fishing access rights</li>
+          </ul>
+        </div>
+        <div class="proc-detail-section" style="margin-top: 10px;">
+          <strong>Bilateral Focus:</strong> Tanzania-Mozambique Ruvuma Estuary Marine Corridor.
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="process-visual">
+    <div class="visual-default" id="visual-default-view">
+      <img src="IMG_2543.JPG" alt="Stakeholder Meeting">
+      <div class="visual-caption">Stakeholder Engagement Session in Mtwara</div>
+    </div>
+    <div class="visual-detail" id="visual-detail-view" style="display: none;">
+      <h4 id="detail-proc-title">Governance Details</h4>
+      <div id="detail-proc-content"></div>
+      <button class="back-to-img-btn" id="btn-back-to-img">View Landscape Photo</button>
+    </div>
+  </div>
+</div>
+
+<style>
+.processes-explorer {
+  display: flex;
+  gap: 20px;
+  height: 480px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.processes-list {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+.processes-list::-webkit-scrollbar {
+  width: 6px;
+}
+.processes-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+.processes-list::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 20px;
+}
+
+.process-item {
+  display: flex;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-sizing: border-box;
+}
+
+.process-item:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  transform: translateX(2px);
+}
+
+.process-item.active {
+  background: #f0f7f9;
+  border-color: #004763;
+  border-left: 4px solid #004763;
+  padding-left: 11px;
+}
+
+.process-num {
+  font-size: 1.1em;
+  font-weight: 800;
+  color: #0f766e;
+  opacity: 0.8;
+  line-height: 1.1;
+}
+
+.process-info h3 {
+  font-size: 0.65em !important;
+  font-weight: 700;
+  color: #004763;
+  margin: 0 0 4px 0 !important;
+  line-height: 1.2;
+}
+
+.process-info p {
+  font-size: 0.55em !important;
+  color: #475569;
+  margin: 0 !important;
+  line-height: 1.3 !important;
+}
+
+.process-visual {
+  flex: 0.8;
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #cbd5e1;
+  height: 100%;
+  background: #f8fafc;
+  box-shadow: 0 4px 12px rgba(0,71,99,0.04);
+}
+
+.visual-default {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.visual-default img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.visual-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 71, 99, 0.85);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  color: #ffffff;
+  font-size: 0.55em;
+  padding: 6px 12px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.visual-detail {
+  padding: 16px;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#detail-proc-title {
+  font-size: 0.7em !important;
+  font-weight: 700 !important;
+  color: #004763 !important;
+  border-bottom: 2px solid #0f766e;
+  padding-bottom: 8px;
+  margin: 0 0 10px 0 !important;
+}
+
+#detail-proc-content {
+  font-size: 0.6em !important;
+  color: #334155;
+  line-height: 1.4;
+  flex-grow: 1;
+}
+
+#detail-proc-content ul {
+  margin: 5px 0 0 0;
+  padding-left: 18px;
+}
+
+#detail-proc-content li {
+  margin-bottom: 4px;
+}
+
+.back-to-img-btn {
+  padding: 6px 12px;
+  font-size: 0.55em;
+  font-weight: 600;
+  color: #004763;
+  border: 1px solid #004763;
+  background: transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  align-self: flex-start;
+  font-family: inherit;
+}
+
+.back-to-img-btn:hover {
+  background: #004763;
+  color: #ffffff;
+}
+
+/* Print Compatibility */
+@media print, .print-pdf {
+  .processes-explorer {
+    display: block !important;
+    height: auto !important;
+  }
+  .processes-list {
+    display: block !important;
+    overflow: visible !important;
+  }
+  .process-item {
+    margin-bottom: 12px !important;
+    page-break-inside: avoid;
+  }
+  .process-details-data {
+    display: block !important;
+    margin-top: 10px !important;
+    border-top: 1px dashed #cbd5e1 !important;
+    padding-top: 10px !important;
+  }
+  .process-visual {
+    display: none !important;
+  }
+}
+</style>
+
+<script>
+(function() {
+  function initProcessesExplorer() {
+    const explorer = document.querySelector('.processes-explorer');
+    if (!explorer) return;
+    
+    const items = explorer.querySelectorAll('.process-item');
+    const defaultView = explorer.querySelector('#visual-default-view');
+    const detailView = explorer.querySelector('#visual-detail-view');
+    const detailTitle = explorer.querySelector('#detail-proc-title');
+    const detailContent = explorer.querySelector('#detail-proc-content');
+    const backBtn = explorer.querySelector('#btn-back-to-img');
+    
+    function showDetail(item) {
+      items.forEach(i => i.classList.remove('active'));
+      item.classList.add('active');
+      
+      const title = item.querySelector('h3').textContent;
+      const detailsHtml = item.querySelector('.process-details-data').innerHTML;
+      
+      detailTitle.textContent = title;
+      detailContent.innerHTML = detailsHtml;
+      
+      defaultView.style.display = 'none';
+      detailView.style.display = 'flex';
+    }
+    
+    items.forEach(item => {
+      item.addEventListener('click', () => {
+        showDetail(item);
+      });
+    });
+    
+    if (backBtn) {
+      backBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        items.forEach(i => i.classList.remove('active'));
+        detailView.style.display = 'none';
+        defaultView.style.display = 'block';
+      });
+    }
+  }
+  
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initProcessesExplorer);
+  } else {
+    initProcessesExplorer();
+  }
+})();
+</script>
+```
+
+## Pillar II: Seascape Durability & Financing
+Focus on securing long-term management and financial self-sufficiency.
+
+```{=html}
+<div class="finance-dashboard">
+  <!-- Formula Display -->
+  <div class="finance-formula-container">
+    <div class="formula-title">Transition Formula:</div>
+    <div class="formula-expression">
+      <span class="formula-term term-total">F<sub>total</sub></span> =
+      <span class="formula-term term-donor active" id="term-donor">F<sub>donor</sub></span> +
+      <span class="formula-term term-district" id="term-district">F<sub>district</sub></span> +
+      <span class="formula-term term-private" id="term-private">F<sub>private</sub></span> +
+      <span class="formula-term term-fund" id="term-fund">F<sub>conservation\_fund</sub></span>
+    </div>
+  </div>
+
+  <!-- Stepper / Phase Selector -->
+  <div class="finance-stepper">
+    <button class="step-btn active" data-phase="1">
+      <span class="step-num">Phase 1</span>
+      <span class="step-label">Years 1–2: Donor Phase</span>
+    </button>
+    <button class="step-btn" data-phase="2">
+      <span class="step-num">Phase 2</span>
+      <span class="step-label">Years 2–4: Co-financing</span>
+    </button>
+    <button class="step-btn" data-phase="3">
+      <span class="step-num">Phase 3</span>
+      <span class="step-label">Year 4+: Self-Sustaining</span>
+    </button>
+  </div>
+
+  <div class="finance-body">
+    <!-- Left Column: Funding Breakdown & Bars -->
+    <div class="finance-chart-pane">
+      <h4 class="pane-title">Funding Allocation & Sources</h4>
+      
+      <div class="progress-group">
+        <div class="progress-info">
+          <span class="progress-label">Donor Support (IUCN Project)</span>
+          <span class="progress-pct" id="pct-donor">100%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-bar bar-donor" id="bar-donor" style="width: 100%;"></div>
+        </div>
+      </div>
+      
+      <div class="progress-group">
+        <div class="progress-info">
+          <span class="progress-label">District Council Co-financing</span>
+          <span class="progress-pct" id="pct-district">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-bar bar-district" id="bar-district" style="width: 0%;"></div>
+        </div>
+      </div>
+      
+      <div class="progress-group">
+        <div class="progress-info">
+          <span class="progress-label">Private Sector Membership Fees</span>
+          <span class="progress-pct" id="pct-private">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-bar bar-private" id="bar-private" style="width: 0%;"></div>
+        </div>
+      </div>
+      
+      <div class="progress-group">
+        <div class="progress-info">
+          <span class="progress-label">Independent Seascape Conservation Fund</span>
+          <span class="progress-pct" id="pct-fund">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-bar bar-fund" id="bar-fund" style="width: 0%;"></div>
+        </div>
+      </div>
+      
+      <div class="source-detail-box" id="source-detail-text">
+        <strong>Funding Source:</strong> IUCN <em>Pamoja Tuhifadhi Bahari Yetu</em> project budget.
+      </div>
+    </div>
+
+    <!-- Right Column: Durability Drivers -->
+    <div class="finance-drivers-pane">
+      <div class="drivers-box">
+        <div class="drivers-header">⚓ Durability Drivers & Actions</div>
+        <ul class="drivers-list" id="drivers-list-ul">
+          <li>Establish Multi-Stakeholder Forum Secretariat operations</li>
+          <li>Establish baseline monitoring systems across sector corridors</li>
+          <li>Build community co-management foundations with BMUs and CFMAs</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+.finance-dashboard {
+  width: 100%;
+  height: 480px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 10px 25px -5px rgba(0, 71, 99, 0.05), 0 8px 10px -6px rgba(0, 71, 99, 0.05);
+}
+
+.finance-formula-container {
+  background: #f8fafc;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  justify-content: center;
+}
+
+.formula-title {
+  font-size: 0.6em;
+  font-weight: bold;
+  color: #64748b;
+  text-transform: uppercase;
+}
+
+.formula-expression {
+  font-size: 0.7em;
+  font-weight: 700;
+  color: #1e293b;
+  font-family: monospace;
+}
+
+.formula-term {
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: #e2e8f0;
+  color: #475569;
+  transition: all 0.25s ease;
+}
+
+.formula-term.active {
+  background: #004763;
+  color: #ffffff;
+  font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0,71,99,0.15);
+}
+
+.term-total {
+  background: transparent;
+  color: #004763;
+  border: 1px solid #004763;
+}
+
+.finance-stepper {
+  display: flex;
+  gap: 8px;
+}
+
+.step-btn {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.step-btn:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+
+.step-btn.active {
+  background: #f0f7f9;
+  border-color: #004763;
+  box-shadow: 0 4px 6px rgba(0,71,99,0.05);
+}
+
+.step-num {
+  font-size: 0.55em;
+  font-weight: bold;
+  color: #0f766e;
+  text-transform: uppercase;
+}
+
+.step-label {
+  font-size: 0.65em;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.finance-body {
+  display: flex;
+  gap: 20px;
+  flex-grow: 1;
+  height: calc(100% - 130px);
+  overflow: hidden;
+}
+
+.finance-chart-pane {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+}
+
+.finance-drivers-pane {
+  flex: 0.8;
+}
+
+.pane-title {
+  font-size: 0.65em !important;
+  font-weight: bold;
+  color: #004763;
+  margin: 0 0 4px 0 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.progress-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.6em;
+  font-weight: 600;
+  color: #475569;
+}
+
+.progress-pct {
+  font-weight: 700;
+  color: #004763;
+}
+
+.progress-track {
+  height: 8px;
+  width: 100%;
+  background: #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0;
+  border-radius: 10px;
+  transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bar-donor { background: #004763; }
+.bar-district { background: #0f766e; }
+.bar-private { background: #0284c7; }
+.bar-fund { background: #f59e0b; }
+
+.source-detail-box {
+  background: #f0f7f9;
+  border-left: 4px solid #004763;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 0.55em;
+  color: #334155;
+  margin-top: auto;
+}
+
+.drivers-box {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 12px;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.drivers-header {
+  font-size: 0.65em;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #004763;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 6px;
+}
+
+.drivers-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.drivers-list li {
+  font-size: 0.6em;
+  color: #334155;
+  line-height: 1.3;
+}
+
+/* Print compatibility */
+@media print, .print-pdf {
+  .finance-stepper {
+    display: none !important;
+  }
+  .finance-dashboard {
+    height: auto !important;
+    display: block !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+  }
+  .finance-formula-container {
+    margin-bottom: 15px !important;
+  }
+  .finance-body {
+    display: block !important;
+    height: auto !important;
+  }
+  .finance-chart-pane {
+    display: block !important;
+    height: auto !important;
+    margin-bottom: 15px !important;
+  }
+  .finance-chart-pane::after {
+    content: "Transition summary: Shift from 100% donor reliance in Years 1-2 to local co-financing (District & Private sector >= 40%) in Years 2-4, and eventually to independent Trust Fund (Conservation Fund >= 60%) support after Year 4.";
+    display: block;
+    font-size: 0.55em;
+    color: #64748b;
+    margin-top: 10px;
+    font-style: italic;
+  }
+  .finance-drivers-pane {
+    display: block !important;
+  }
+  .drivers-box {
+    border: 1px solid #cbd5e1 !important;
+    background: #ffffff !important;
+  }
+}
+</style>
+
+<script>
+(function() {
+  const phaseData = {
+    1: {
+      formulaTerms: { donor: true, district: false, private: false, fund: false },
+      values: { donor: 100, district: 0, private: 0, fund: 0 },
+      source: "<strong>Funding Source:</strong> IUCN <em>Pamoja Tuhifadhi Bahari Yetu</em> project budget.",
+      drivers: [
+        "Establish Multi-Stakeholder Forum Secretariat operations",
+        "Establish baseline monitoring systems across sector corridors",
+        "Build community co-management foundations with BMUs and CFMAs"
+      ]
+    },
+    2: {
+      formulaTerms: { donor: true, district: true, private: true, fund: false },
+      values: { donor: 60, district: 25, private: 15, fund: 0 },
+      source: "<strong>Funding Source:</strong> Shared between district council budget lines and private sector membership fees (Co-financing total &ge; 40%).",
+      drivers: [
+        "Formalize District Council budgetary allocations",
+        "Initiate private sector membership agreements and fees",
+        "Deploy polycentric local co-management models"
+      ]
+    },
+    3: {
+      formulaTerms: { donor: false, district: true, private: true, fund: true },
+      values: { donor: 0, district: 20, private: 20, fund: 60 },
+      source: "<strong>Funding Source:</strong> Independent Mtwara Seascape Conservation Fund (Trust Fund) (&ge; 60%) + continuing district & private contributions.",
+      drivers: [
+        "Disburse sustainable trust fund interest yields",
+        "Maintain fully localized revenue streams and compliance",
+        "Support gender-equitable & climate-smart livelihoods"
+      ]
+    }
+  };
+
+  function initFinanceDashboard() {
+    const dashboard = document.querySelector('.finance-dashboard');
+    if (!dashboard) return;
+    
+    const stepBtns = dashboard.querySelectorAll('.step-btn');
+    
+    // Formula terms
+    const termDonor = dashboard.querySelector('#term-donor');
+    const termDistrict = dashboard.querySelector('#term-district');
+    const termPrivate = dashboard.querySelector('#term-private');
+    const termFund = dashboard.querySelector('#term-fund');
+    
+    // Percentages
+    const pctDonor = dashboard.querySelector('#pct-donor');
+    const pctDistrict = dashboard.querySelector('#pct-district');
+    const pctPrivate = dashboard.querySelector('#pct-private');
+    const pctFund = dashboard.querySelector('#pct-fund');
+    
+    // Progress Bars
+    const barDonor = dashboard.querySelector('#bar-donor');
+    const barDistrict = dashboard.querySelector('#bar-district');
+    const barPrivate = dashboard.querySelector('#bar-private');
+    const barFund = dashboard.querySelector('#bar-fund');
+    
+    // Source Text and Drivers List
+    const sourceText = dashboard.querySelector('#source-detail-text');
+    const driversList = dashboard.querySelector('#drivers-list-ul');
+    
+    function updatePhase(phaseNum) {
+      const data = phaseData[phaseNum];
+      if (!data) return;
+      
+      // Update Step buttons
+      stepBtns.forEach(btn => {
+        if (btn.getAttribute('data-phase') === String(phaseNum)) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+      
+      // Update Formula Terms active state
+      termDonor.classList.toggle('active', data.formulaTerms.donor);
+      termDistrict.classList.toggle('active', data.formulaTerms.district);
+      termPrivate.classList.toggle('active', data.formulaTerms.private);
+      termFund.classList.toggle('active', data.formulaTerms.fund);
+      
+      // Update text details in the formula expression
+      termDonor.innerHTML = `F<sub>donor</sub> (${data.values.donor}%)`;
+      termDistrict.innerHTML = `F<sub>district</sub> (${data.values.district}%)`;
+      termPrivate.innerHTML = `F<sub>private</sub> (${data.values.private}%)`;
+      termFund.innerHTML = `F<sub>conservation\_fund</sub> (${data.values.fund}%)`;
+      
+      // Update Percentages
+      pctDonor.textContent = `${data.values.donor}%`;
+      pctDistrict.textContent = `${data.values.district}%`;
+      pctPrivate.textContent = `${data.values.private}%`;
+      pctFund.textContent = `${data.values.fund}%`;
+      
+      // Update Progress Bars
+      barDonor.style.width = `${data.values.donor}%`;
+      barDistrict.style.width = `${data.values.district}%`;
+      barPrivate.style.width = `${data.values.private}%`;
+      barFund.style.width = `${data.values.fund}%`;
+      
+      // Update Source Text
+      sourceText.innerHTML = data.source;
+      
+      // Update Drivers List
+      driversList.innerHTML = '';
+      data.drivers.forEach(driver => {
+        const li = document.createElement('li');
+        li.textContent = driver;
+        driversList.appendChild(li);
+      });
+    }
+    
+    stepBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const phase = parseInt(btn.getAttribute('data-phase'), 10);
+        updatePhase(phase);
+      });
+    });
+    
+    // Set initial phase
+    updatePhase(1);
+  }
+  
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initFinanceDashboard);
+  } else {
+    initFinanceDashboard();
+  }
+})();
+</script>
+```
+
+## Pillar III: Strategic Action Program & KPIs
+
+Progress is tracked through a structured logical framework aligned to key outcomes:
+
+```{=html}
+<div class="kpi-dashboard">
+  <div class="kpi-controls">
+    <div class="kpi-tabs">
+      <button class="kpi-tab active" data-level="all">All Levels</button>
+      <button class="kpi-tab" data-level="goal">Goal</button>
+      <button class="kpi-tab" data-level="outcome">Outcomes</button>
+      <button class="kpi-tab" data-level="output">Outputs</button>
+    </div>
+    <div class="kpi-search-wrapper">
+      <span class="search-icon">🔍</span>
+      <input type="text" class="kpi-search-input" placeholder="Search KPIs, verification, assumptions...">
+    </div>
+  </div>
+
+  <div class="kpi-content">
+    <div class="kpi-list">
+      
+      <!-- Card 1: Goal 1 -->
+      <div class="kpi-card" data-level="goal" data-id="1">
+        <div class="kpi-card-header">
+          <span class="kpi-badge badge-goal">Goal</span>
+          <span class="kpi-title">% Increase in Live Coral Cover & Fish Biomass</span>
+        </div>
+        <div class="kpi-details-data">
+          <div class="data-section">
+            <div class="data-section-title">📋 Sources of Verification</div>
+            <div class="data-section-content">
+              <ul>
+                <li>Ecological survey reports</li>
+              </ul>
+            </div>
+          </div>
+          <div class="data-section">
+            <div class="data-section-title">🔑 Critical Assumptions</div>
+            <div class="data-section-content">
+              Political stability remains; Blue Economy Policy supported.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Goal 2 -->
+      <div class="kpi-card" data-level="goal" data-id="2">
+        <div class="kpi-card-header">
+          <span class="kpi-badge badge-goal">Goal</span>
+          <span class="kpi-title">% Reduction in Illegal Fishing</span>
+        </div>
+        <div class="kpi-details-data">
+          <div class="data-section">
+            <div class="data-section-title">📋 Sources of Verification</div>
+            <div class="data-section-content">
+              <ul>
+                <li>Patrol & arrest logs</li>
+              </ul>
+            </div>
+          </div>
+          <div class="data-section">
+            <div class="data-section-title">🔑 Critical Assumptions</div>
+            <div class="data-section-content">
+              Political stability remains; Blue Economy Policy supported.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Outcome 1 -->
+      <div class="kpi-card" data-level="outcome" data-id="3">
+        <div class="kpi-card-header">
+          <span class="kpi-badge badge-outcome">Outcome</span>
+          <span class="kpi-title">M-SSF Formally Established with Signed MoU</span>
+        </div>
+        <div class="kpi-details-data">
+          <div class="data-section">
+            <div class="data-section-title">📋 Sources of Verification</div>
+            <div class="data-section-content">
+              <ul>
+                <li>Signed MoU & Charter</li>
+              </ul>
+            </div>
+          </div>
+          <div class="data-section">
+            <div class="data-section-title">🔑 Critical Assumptions</div>
+            <div class="data-section-content">
+              Member institutions commit staff time & financial quotas.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: Outcome 2 -->
+      <div class="kpi-card" data-level="outcome" data-id="4">
+        <div class="kpi-card-header">
+          <span class="kpi-badge badge-outcome">Outcome</span>
+          <span class="kpi-title">Adopted MBREMP GMP</span>
+        </div>
+        <div class="kpi-details-data">
+          <div class="data-section">
+            <div class="data-section-title">📋 Sources of Verification</div>
+            <div class="data-section-content">
+              <ul>
+                <li>Government Gazette</li>
+              </ul>
+            </div>
+          </div>
+          <div class="data-section">
+            <div class="data-section-title">🔑 Critical Assumptions</div>
+            <div class="data-section-content">
+              Member institutions commit staff time & financial quotas.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5: Outcome 3 -->
+      <div class="kpi-card" data-level="outcome" data-id="5">
+        <div class="kpi-card-header">
+          <span class="kpi-badge badge-outcome">Outcome</span>
+          <span class="kpi-title">% Increase in Household Income</span>
+        </div>
+        <div class="kpi-details-data">
+          <div class="data-section">
+            <div class="data-section-title">📋 Sources of Verification</div>
+            <div class="data-section-content">
+              <ul>
+                <li>Livelihood survey data</li>
+              </ul>
+            </div>
+          </div>
+          <div class="data-section">
+            <div class="data-section-title">🔑 Critical Assumptions</div>
+            <div class="data-section-content">
+              Member institutions commit staff time & financial quotas.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6: Output 1 -->
+      <div class="kpi-card" data-level="output" data-id="6">
+        <div class="kpi-card-header">
+          <span class="kpi-badge badge-output">Output</span>
+          <span class="kpi-title">Plenary (2/yr) & Steering Comm (4/yr) Held</span>
+        </div>
+        <div class="kpi-details-data">
+          <div class="data-section">
+            <div class="data-section-title">📋 Sources of Verification</div>
+            <div class="data-section-content">
+              <ul>
+                <li>Meeting minutes</li>
+              </ul>
+            </div>
+          </div>
+          <div class="data-section">
+            <div class="data-section-title">🔑 Critical Assumptions</div>
+            <div class="data-section-content">
+              Financial partners (CRDB/NMB) maintain credit programs.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 7: Output 2 -->
+      <div class="kpi-card" data-level="output" data-id="7">
+        <div class="kpi-card-header">
+          <span class="kpi-badge badge-output">Output</span>
+          <span class="kpi-title">Hectares of Mangroves Restored</span>
+        </div>
+        <div class="kpi-details-data">
+          <div class="data-section">
+            <div class="data-section-title">📋 Sources of Verification</div>
+            <div class="data-section-content">
+              <ul>
+                <li>Restoration maps & audits</li>
+              </ul>
+            </div>
+          </div>
+          <div class="data-section">
+            <div class="data-section-title">🔑 Critical Assumptions</div>
+            <div class="data-section-content">
+              Financial partners (CRDB/NMB) maintain credit programs.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 8: Output 3 -->
+      <div class="kpi-card" data-level="output" data-id="8">
+        <div class="kpi-card-header">
+          <span class="kpi-badge badge-output">Output</span>
+          <span class="kpi-title">Blue Economy Training Completed</span>
+        </div>
+        <div class="kpi-details-data">
+          <div class="data-section">
+            <div class="data-section-title">📋 Sources of Verification</div>
+            <div class="data-section-content">
+              <ul>
+                <li>Bank disbursement logs</li>
+              </ul>
+            </div>
+          </div>
+          <div class="data-section">
+            <div class="data-section-title">🔑 Critical Assumptions</div>
+            <div class="data-section-content">
+              Financial partners (CRDB/NMB) maintain credit programs.
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="kpi-detail" id="kpi-detail-view">
+      <!-- Selected card detail displays here dynamically -->
+    </div>
+  </div>
+</div>
+
+<style>
+.kpi-dashboard {
+  width: 100%;
+  height: 480px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 25px -5px rgba(0, 71, 99, 0.05), 0 8px 10px -6px rgba(0, 71, 99, 0.05);
+}
+
+.kpi-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 15px;
+}
+
+.kpi-tabs {
+  display: flex;
+  gap: 6px;
+  background: #f1f5f9;
+  padding: 4px;
+  border-radius: 8px;
+}
+
+.kpi-tab {
+  padding: 6px 14px;
+  border: none;
+  background: transparent;
+  font-size: 0.65em !important;
+  font-weight: 600;
+  color: #475569;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.kpi-tab.active {
+  background: #ffffff;
+  color: #004763;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.kpi-search-wrapper {
+  position: relative;
+  flex-grow: 1;
+  max-width: 320px;
+}
+
+.kpi-search-input {
+  width: 100%;
+  padding: 6px 12px 6px 32px;
+  font-size: 0.65em !important;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.2s ease;
+  background: #ffffff;
+  color: #1e293b;
+  font-family: inherit;
+}
+
+.kpi-search-input:focus {
+  border-color: #004763;
+  box-shadow: 0 0 0 2px rgba(0,71,99,0.1);
+}
+
+.search-icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.7em;
+  color: #94a3b8;
+}
+
+.kpi-content {
+  display: flex;
+  gap: 20px;
+  height: calc(100% - 45px);
+  overflow: hidden;
+}
+
+.kpi-list {
+  flex: 1.2;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-right: 8px;
+}
+
+.kpi-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.kpi-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.kpi-list::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 20px;
+}
+
+.kpi-list::-webkit-scrollbar-thumb:hover {
+  background-color: #94a3b8;
+}
+
+.kpi-card {
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-sizing: border-box;
+}
+
+.kpi-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0, 71, 99, 0.06);
+  border-color: #cbd5e1;
+}
+
+.kpi-card.active {
+  border-color: #004763;
+  background: #f0f7f9;
+  box-shadow: 0 4px 10px rgba(0, 71, 99, 0.1);
+  border-left: 4px solid #004763;
+  padding-left: 11px;
+}
+
+.kpi-card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.kpi-badge {
+  padding: 2px 6px;
+  font-size: 0.5em !important;
+  font-weight: 700;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  color: #ffffff;
+  display: inline-block;
+  line-height: 1.4;
+}
+
+.badge-goal {
+  background: linear-gradient(135deg, #004763, #026388);
+}
+
+.badge-outcome {
+  background: linear-gradient(135deg, #0f766e, #14b8a6);
+}
+
+.badge-output {
+  background: linear-gradient(135deg, #64748b, #94a3b8);
+}
+
+.kpi-title {
+  font-size: 0.65em !important;
+  font-weight: 600;
+  color: #1e293b;
+  line-height: 1.3;
+}
+
+.kpi-details-data {
+  display: none;
+}
+
+.kpi-detail {
+  flex: 0.8;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 12px;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);
+  overflow-y: auto;
+}
+
+.detail-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 10px;
+  margin-bottom: 4px;
+}
+
+.detail-title {
+  font-size: 0.7em !important;
+  font-weight: 700 !important;
+  color: #004763 !important;
+  margin: 0 !important;
+  line-height: 1.3 !important;
+}
+
+.detail-body .data-section {
+  margin-bottom: 12px;
+}
+
+.detail-body .data-section-title {
+  font-size: 0.6em !important;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #0f766e;
+  letter-spacing: 0.05em;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.detail-body .data-section-content {
+  font-size: 0.65em !important;
+  color: #334155;
+  line-height: 1.4;
+}
+
+.detail-body .data-section-content ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.detail-body .data-section-content li {
+  margin-bottom: 4px;
+}
+
+.detail-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+  color: #94a3b8;
+  padding: 20px;
+}
+
+.empty-icon {
+  font-size: 2em;
+  margin-bottom: 8px;
+  opacity: 0.7;
+}
+
+.detail-empty-state p {
+  font-size: 0.65em;
+  max-width: 220px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* Print layout */
+@media print, .print-pdf {
+  .kpi-controls {
+    display: none !important;
+  }
+  .kpi-dashboard {
+    height: auto !important;
+    display: block !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+  }
+  .kpi-content {
+    display: block !important;
+    height: auto !important;
+  }
+  .kpi-list {
+    display: block !important;
+    height: auto !important;
+    overflow: visible !important;
+    padding-right: 0 !important;
+  }
+  .kpi-card {
+    display: block !important;
+    margin-bottom: 16px !important;
+    page-break-inside: avoid;
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    background: #ffffff !important;
+    transform: none !important;
+    padding: 12px !important;
+  }
+  .kpi-details-data {
+    display: block !important;
+    margin-top: 10px !important;
+    border-top: 1px dashed #cbd5e1 !important;
+    padding-top: 10px !important;
+  }
+  .kpi-detail {
+    display: none !important;
+  }
+  .data-section {
+    margin-top: 8px;
+  }
+  .data-section-title {
+    font-size: 0.6em !important;
+    font-weight: bold;
+    color: #64748b;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .data-section-content {
+    font-size: 0.65em !important;
+    color: #334155;
+  }
+}
+</style>
+
+<script>
+(function() {
+  function initKpiDashboard() {
+    const dashboard = document.querySelector('.kpi-dashboard');
+    if (!dashboard) return;
+    
+    const cards = dashboard.querySelectorAll('.kpi-card');
+    const tabs = dashboard.querySelectorAll('.kpi-tab');
+    const searchInput = dashboard.querySelector('.kpi-search-input');
+    const detailView = dashboard.querySelector('#kpi-detail-view');
+    
+    let activeLevel = 'all';
+    let searchQuery = '';
+    
+    function selectCard(card) {
+      if (!card) {
+        detailView.innerHTML = `
+          <div class="detail-empty-state">
+            <div class="empty-icon">📊</div>
+            <p>No matching Key Performance Indicators found.</p>
+          </div>
+        `;
+        return;
+      }
+      
+      cards.forEach(c => c.classList.remove('active'));
+      card.classList.add('active');
+      
+      const titleText = card.querySelector('.kpi-title').textContent;
+      const badgeHtml = card.querySelector('.kpi-badge').outerHTML;
+      const detailsHtml = card.querySelector('.kpi-details-data').innerHTML;
+      
+      detailView.innerHTML = `
+        <div class="detail-header">
+          ${badgeHtml}
+          <h4 class="detail-title">${titleText}</h4>
+        </div>
+        <div class="detail-body">
+          ${detailsHtml}
+        </div>
+      `;
+    }
+    
+    function filterDashboard() {
+      let firstVisibleCard = null;
+      
+      cards.forEach(card => {
+        const level = card.getAttribute('data-level');
+        const text = (card.textContent || '').toLowerCase();
+        
+        const matchesLevel = activeLevel === 'all' || level === activeLevel;
+        const matchesSearch = text.includes(searchQuery);
+        
+        if (matchesLevel && matchesSearch) {
+          card.style.display = 'block';
+          if (!firstVisibleCard) {
+            firstVisibleCard = card;
+          }
+        } else {
+          card.style.display = 'none';
+        }
+      });
+      
+      selectCard(firstVisibleCard);
+    }
+    
+    cards.forEach(card => {
+      card.addEventListener('click', () => {
+        selectCard(card);
+      });
+    });
+    
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        activeLevel = tab.getAttribute('data-level');
+        filterDashboard();
+      });
+    });
+    
+    if (searchInput) {
+      searchInput.addEventListener('input', (e) => {
+        searchQuery = (e.target.value || '').toLowerCase().trim();
+        filterDashboard();
+      });
+    }
+    
+    filterDashboard();
+  }
+  
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initKpiDashboard);
+  } else {
+    initKpiDashboard();
+  }
+})();
+</script>
+```
+
+<!-- ## [Stop 3] Final Discussion & Way Forward {.qa-slide}
+
+::: {.question-prompt}
+### 💬 Plenary Wrap-Up & Next Steps (10-15 Minutes)
+
+1. **Financing Commitments**:
+   *Are the proposed institutional contributions (Years 2-4) realistic for local District Councils, and how do we incentivize gas/industrial private sector buy-in?*
+
+2. **Formalization Pathway**:
+   *What are the immediate legal and administrative steps required to secure signatures for the Memorandum of Understanding (MoU) by the Regional Commissioner?*
+
+3. **Inaugural Meeting**:
+   *Setting the agenda and date for the first official M-SSF Plenary session.*
+::: -->
+
+## Strategic Summary
+
+```{=html}
+<div class="summary-explorer">
+  <div class="summary-left">
+    <p class="summary-intro-txt">The <strong>Mtwara Seascape Strategic Management Framework (MSSF)</strong> delivers a structured governance path for Tanzania’s key southern marine corridor:</p>
+    
+    <div class="summary-list">
+      <div class="summary-card active" data-sum="gov">
+        <div class="sum-card-icon">🏛️</div>
+        <div class="sum-card-info">
+          <h3>Integrated Governance</h3>
+          <p>Overcomes fragmentation through the Multi-Stakeholder Forum (M-SSF).</p>
+        </div>
+        <div class="sum-details-data" style="display:none;">
+          <div class="sum-metric">Target: 100% Inter-Agency Coordination</div>
+          <div class="sum-desc">
+            <strong>Action Path:</strong> Unifies separate departmental mandates (MBREMP, TFS, District Councils) under the Regional Commissioner. Focuses on seascape-scale planning, cross-border sharing, and synchronized conservation operations.
+          </div>
+          <div class="sum-takeaway-override">
+            By coordinating mandates under the M-SSF, we transition from siloed enforcement to unified, seascape-scale governance.
+          </div>
+        </div>
+      </div>
+
+      <div class="summary-card" data-sum="con">
+        <div class="sum-card-icon">🐠</div>
+        <div class="sum-card-info">
+          <h3>Targeted Conservation</h3>
+          <p>Protects habitats and restores fish biomass above the resilience threshold.</p>
+        </div>
+        <div class="sum-details-data" style="display:none;">
+          <div class="sum-metric">Goal: Fish Biomass B &ge; 2 / 100 m²</div>
+          <div class="sum-desc">
+            <strong>Action Path:</strong> Protects $98.98\text{ km}^2$ of mangroves and $45.40\text{ km}^2$ of coral reefs. Regulates critical fisheries to restore biomass in open-access zones above the tipping point.
+          </div>
+          <div class="sum-takeaway-override">
+            Restoring biomass above the threshold preserves coral systems and stabilizes resource supply for communities.
+          </div>
+        </div>
+      </div>
+
+      <div class="summary-card" data-sum="eng">
+        <div class="sum-card-icon">👥</div>
+        <div class="sum-card-info">
+          <h3>Inclusive Engagement</h3>
+          <p>Aligns statutory authority with local legitimacy via MCDA-driven tiers.</p>
+        </div>
+        <div class="sum-details-data" style="display:none;">
+          <div class="sum-metric">Framework: 4 Operational Tiers</div>
+          <div class="sum-desc">
+            <strong>Action Path:</strong> Evaluates and matches stakeholders (from executive agencies to local Beach Management Units) to clear roles based on legitimacy, mandate, and impact capacity.
+          </div>
+          <div class="sum-takeaway-override">
+            Aligning authority with community legitimacy ensures regulations are respected and co-managed locally.
+          </div>
+        </div>
+      </div>
+
+      <div class="summary-card" data-sum="fin">
+        <div class="sum-card-icon">💰</div>
+        <div class="sum-card-info">
+          <h3>Financing Transition</h3>
+          <p>Phases shifts toward an independent Conservation Trust Fund.</p>
+        </div>
+        <div class="sum-details-data" style="display:none;">
+          <div class="sum-metric">End-State: Self-Sustaining Trust Fund</div>
+          <div class="sum-desc">
+            <strong>Action Path:</strong> Moves away from donor reliance. Transitions funding structures step-by-step from 100% donor grants to sustainable local district revenues, public-private partnerships, and trust endowments.
+          </div>
+          <div class="sum-takeaway-override">
+            A secure financial transition ensures rangers, monitoring projects, and local credit lines remain funded.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="summary-right">
+    <div class="sum-impact-panel" id="sum-impact-view">
+      <div class="sum-impact-header">
+        <span class="sum-impact-badge" id="sum-badge-txt">🏛️ Core Focus</span>
+        <h4 id="sum-title-txt">Integrated Governance</h4>
+      </div>
+      <div class="sum-impact-body">
+        <div class="sum-metric-box" id="sum-metric-txt">Target: 100% Inter-Agency Coordination</div>
+        <div id="sum-body-txt">
+          <strong>Action Path:</strong> Unifies separate departmental mandates (MBREMP, TFS, District Councils) under the Regional Commissioner. Focuses on seascape-scale planning, cross-border sharing, and synchronized conservation operations.
+        </div>
+      </div>
+      
+      <div class="sum-highlight-box">
+        <div class="sum-box-title">Key Strategic Takeaway</div>
+        <p id="sum-takeaway-txt">By bridging statutory authority with community legitimacy, the M-SSF ensures healthy ecosystems and resilient livelihoods reinforce each other for generations.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+.summary-explorer {
+  display: flex;
+  gap: 20px;
+  height: 480px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.summary-left {
+  flex: 1.1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.summary-intro-txt {
+  font-size: 0.6em !important;
+  color: #334155;
+  margin: 0 !important;
+  line-height: 1.35;
+}
+
+.summary-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow-y: auto;
+  padding-right: 6px;
+  flex-grow: 1;
+}
+
+.summary-list::-webkit-scrollbar {
+  width: 6px;
+}
+.summary-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+.summary-list::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 20px;
+}
+
+.summary-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-sizing: border-box;
+}
+
+.summary-card:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  transform: translateX(2px);
+}
+
+.summary-card.active {
+  background: #f0f7f9;
+  border-color: #004763;
+  border-left: 4px solid #004763;
+  padding-left: 9px;
+}
+
+.sum-card-icon {
+  font-size: 1.2em;
+  line-height: 1;
+}
+
+.sum-card-info h3 {
+  font-size: 0.65em !important;
+  font-weight: 700;
+  color: #004763;
+  margin: 0 0 2px 0 !important;
+  line-height: 1.2;
+}
+
+.sum-card-info p {
+  font-size: 0.52em !important;
+  color: #64748b;
+  margin: 0 !important;
+  line-height: 1.3 !important;
+}
+
+.summary-right {
+  flex: 0.9;
+  height: 100%;
+}
+
+.sum-impact-panel {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 18px;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 4px 12px rgba(0,71,99,0.03);
+}
+
+.sum-impact-header {
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sum-impact-badge {
+  font-size: 0.5em;
+  font-weight: 700;
+  background-color: #e0f2fe;
+  color: #0369a1;
+  padding: 2px 8px;
+  border-radius: 4px;
+  align-self: flex-start;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+#sum-title-txt {
+  font-size: 0.75em !important;
+  font-weight: 800 !important;
+  color: #004763 !important;
+  margin: 0 !important;
+}
+
+.sum-impact-body {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sum-metric-box {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.6em !important;
+  font-weight: 700;
+  color: #0f766e;
+}
+
+#sum-body-txt {
+  font-size: 0.6em !important;
+  color: #475569;
+  line-height: 1.4;
+}
+
+#sum-body-txt strong {
+  color: #0f766e;
+  text-transform: uppercase;
+  font-size: 0.95em !important;
+  letter-spacing: 0.03em;
+}
+
+.sum-highlight-box {
+  background: #004763;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #ffffff;
+  margin-top: 10px;
+}
+
+.sum-box-title {
+  font-size: 0.5em;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #38bdf8;
+  margin-bottom: 4px;
+}
+
+#sum-takeaway-txt {
+  font-size: 0.58em !important;
+  color: #f1f5f9;
+  margin: 0 !important;
+  line-height: 1.35;
+}
+
+/* Print compatibility */
+@media print, .print-pdf {
+  .summary-explorer {
+    display: block !important;
+    height: auto !important;
+  }
+  .summary-list {
+    display: block !important;
+    overflow: visible !important;
+  }
+  .summary-card {
+    margin-bottom: 12px !important;
+    page-break-inside: avoid;
+  }
+  .sum-details-data {
+    display: block !important;
+    margin-top: 10px !important;
+    border-top: 1px dashed #cbd5e1 !important;
+    padding-top: 10px !important;
+  }
+  .summary-right {
+    display: none !important;
+  }
+}
+</style>
+
+<script>
+(function() {
+  function initSummaryExplorer() {
+    const explorer = document.querySelector('.summary-explorer');
+    if (!explorer) return;
+
+    const cards = explorer.querySelectorAll('.summary-card');
+    const badge = explorer.querySelector('#sum-badge-txt');
+    const title = explorer.querySelector('#sum-title-txt');
+    const metric = explorer.querySelector('#sum-metric-txt');
+    const body = explorer.querySelector('#sum-body-txt');
+    const takeaway = explorer.querySelector('#sum-takeaway-txt');
+
+    function selectCard(card) {
+      cards.forEach(c => c.classList.remove('active'));
+      card.classList.add('active');
+
+      const cardTitle = card.querySelector('h3').textContent;
+      const icon = card.querySelector('.sum-card-icon').textContent;
+      const details = card.querySelector('.sum-details-data');
+      
+      const cardMetric = details.querySelector('.sum-metric').textContent;
+      const cardDescHtml = details.querySelector('.sum-desc').innerHTML;
+      const cardTakeaway = details.querySelector('.sum-takeaway-override').textContent;
+
+      badge.textContent = icon + " Focus Component";
+      title.textContent = cardTitle;
+      metric.textContent = cardMetric;
+      body.innerHTML = cardDescHtml;
+      takeaway.textContent = cardTakeaway;
+    }
+
+    cards.forEach(card => {
+      card.addEventListener('click', () => {
+        selectCard(card);
+      });
+    });
+
+    // Initial select
+    if (cards.length > 0) {
+      selectCard(cards[0]);
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initSummaryExplorer);
+  } else {
+    initSummaryExplorer();
+  }
+})();
+</script>
+```
+
+# Thank you {.center background-image="IUCN_logo.png" background-size="15%" background-position="bottom" background-repeat="repeat" background-opacity="0.08"}
+
+::: {style="text-align: center; margin-top: 30px;"}
+### Scan to Access the M-SSF Decision Tool
+
+<div style="margin: 20px auto; width: 180px; height: 180px; padding: 10px; background: white; border: 4px solid #004763; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15); display: inline-block;">
+  <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https://rugo.shinyapps.io/mssf/" alt="QR Code to Mtwara Seascape Dashboard" style="width: 100%; height: 100%; display: block;" />
+</div>
+
+<p style="font-size: 0.8em; font-weight: bold; color: #004763; margin-top: 10px;">
+  <a href="https://rugo.shinyapps.io/mssf/" target="_blank" style="color: #004763; text-decoration: underline;">rugo.shinyapps.io/mssf</a>
+</p>
+::: 

@@ -1,0 +1,534 @@
+---
+title: "Mtwara Seascape Strategic Management Framework"
+subtitle: "A Collaborative Governance Blueprint for Biodiversity & Sustainable Blue Economy"
+author: 
+    - Joseph Perfect Mrema
+    - Masumbuko Semba
+    - Benjamini Mpinga
+
+institution: "International Union for Conservation of Nature (IUCN) ESARO"
+date: "30 June 2026"
+format:
+  revealjs:
+    theme: [default, custom.scss]
+    logo: IUCN_logo.png
+    footer: "Mtwara Seascape Multi-Stakeholder Forum (M-SSF)"
+    slide-number: true
+    show-slide-number: all
+    preview-links: auto
+    self-contained: true
+    transition: slide
+    background-transition: fade
+    width: 1280
+    height: 720
+    scrollable: true
+---
+
+# Agenda {background-image="images/_JAY1835.JPG" background-repeat="no-repeat" background-opacity="0.2"}
+
+::: {.incremental}
+- Context & Scope of the Mtwara Seascape
+- Policy  & Enabling Regulatory Framework
+- Benthic Habitats & Zonation
+- Stakeholder Analysis: MCDA Methodology
+- Four Tiers of Stakeholders & Engagement
+- Strategic Framework
+- Recommendations
+:::
+
+# Context {background-image="images/IMG_2817.JPG" background-repeat="no-repeat" background-opacity="0.3"}
+
+## Scope of the Mtwara Seascape
+
+::: {.columns}
+::: {.column width="55%"}
+The **Mtwara Seascape** is a landscape of national ecological and economic significance in the United Republic of Tanzania.
+
+*   **Geographic Range**: From Litokoto village (Ruvuma Estuary) in the south to Mgao village in the north.
+*   **Total Spatial Extent**: $1,570.84\text{ km}^2$
+*   **Bounding Coordinates**:
+    *   *West*: $39.97579^\circ\text{ E}$ | *East*: $40.50634^\circ\text{ E}$
+    *   *South*: $10.55422^\circ\text{ S}$ | *North*: $10.04389^\circ\text{ S}$
+
+*   **Key Assets**: Mnazi Bay-Ruvuma Estuary Marine Park (MBREMP), extensive mangrove forests, coral reefs, natural gas reserves, and strategic shipping infrastructure.
+:::
+
+::: {.column width="45%"}
+![Map of the Mtwara Seascape boundary](../map_mtwara_seascape.png){width="100%"}
+
+::: {.highlight-box}
+[Social-Ecological Intersection]{.box-title}
+A high-priority conservation landscape that serves simultaneously as a critical national economic corridor, requiring integrated, systemic governance.
+:::
+:::
+:::
+
+
+## Policy & Enabling Regulatory Framework
+
+::: {.columns}
+::: {.column width="50%"}
+*   **National Blue Economy Policy (2024)**: Overarching framework linking economic growth, marine spatial planning, and climate resilience.
+*   **Fisheries Act (2003) & Policy (2015)**: Strategic directives for Ecosystem-Based Management (EBM) and Collaborative Fisheries.
+*   **MPRU Act (1994)**: Statutory foundation for MBREMP and community co-management through Village Liaison Committees (VLCs).
+:::
+
+::: {.column width="50%"}
+*   **Water Resources Management Act (2009)**: Manages upstream river basins (Ruvuma Basin Water Board) impacting estuary health.
+
+![Policy and institutional linkages in the Mtwara Seascape](policy_framework.png){width="100%"}
+:::
+:::
+
+## Challenges & Gap Analysis
+
+::: {.columns}
+::: {.column width="50%"}
+*   **Fragmentation**: Siloed mandates (MBREMP, TFS, District Councils, CFMAs) with no shared planning or data systems.
+![Gap Analysis Framework mapping challenges to governance solutions](mtwara_seascape_gap_analysis.png){width="100%"}
+:::
+
+::: {.column width="50%"}
+
+*   **Expired Mandates**: The MBREMP General Management Plan expired in 2010, creating enforcement bottlenecks.
+*   **Erosion of Co-management**: Beach Management Units (BMUs) and CFMAs lack capacity. In Mikindani, 23 of 44 BMUs operate with expired leadership.
+*   **Socio-Economic Pressures**: Policy resistance due to top-down bans, broken employment promises by industries, and lack of credit access.
+:::
+:::
+
+## [Stop 1] Interactive Q&A: Governance & Coordination {.qa-slide}
+
+::: {.question-prompt}
+### 💬 Facilitated Discussion (5-7 Minutes)
+
+1. **Overcoming Institutional Silos**: 
+   *How do we transition from siloed agency mandates (MBREMP, TFS, Districts) to shared seascape-scale accountability without creating duplicate bureaucracies?*
+
+2. **Reviving Grassroots Co-Management**:
+   *What immediate, local incentives can be offered to community members to revive and democratize expired Beach Management Unit (BMU) leadership?*
+:::
+
+# Seascape Assets {background-image="images/IMG_1508.JPG" background-repeat="no-repeat" background-opacity="0.3"}
+
+
+## Benthic Habitats & Zonation
+
+The spatial distribution and extent of benthic and coastal habitats within the $1,570.84\text{ km}^2$ seascape:
+
+| Benthic / Coastal Habitat Class | Area ($\text{km}^2$) | Area ($\text{ha}$) | Geomorphic Role & Significance |
+|:--------------------------------|:--------------------:|:------------------:|:-------------------------------|
+| **Mangrove Forests**            | $98.98$              | $9,897.73$         | Coast protection, blue carbon sink (Ruvuma) |
+| **Sandy Substrate**             | $74.96$              | $7,495.80$         | Intertidal feeding flats and beach zones |
+| **Coral and Algal Reefs**       | $45.40$              | $4,540.22$         | Thermal refugia, biological engines |
+| **Seagrass Meadows**            | $41.63$              | $4,162.91$         | Nursery grounds, turtle foraging habitat |
+| **Rubble Habitats**             | $34.61$              | $3,460.85$         | Complex micro-niches for invertebrates |
+| **Rocky Reefs**                 | $28.27$              | $2,827.11$         | Hard substrate, benthic habitat complexity |
+| **Microalgal Mats**             | $1.45$               | $145.22$           | Intertidal nutrient cycling |
+
+::: {.footer}
+Data Source: Allen Coral Atlas & Global Mangrove Watch (2024)
+:::
+
+## Priority Fisheries & Biomass Thresholds
+
+::: {.columns}
+::: {.column width="65%"}
+Artisanal fisheries target demersal fish (emperors, snappers), pelagics (tuna, kingfish), and high-value invertebrates (sea cucumbers, octopus).
+
+### The Resilience Threshold Formula:
+$$B_{\text{threshold}} = 2 \text{ individuals} / 100\text{ m}^2$$
+
+*Critical biomass threshold, reefs lose their self-recovery and reproductive capacity.*
+
+*   **MBREMP Core Protected Zones**: $B \approx 12 \text{ individuals} / 100\text{ m}^2$ (Resilient)
+*   **Open-Access Areas**: $B < 2 \text{ individuals} / 100\text{ m}^2$ (Degraded/Vulnerable)
+:::
+
+::: {.column width="35%"}
+![Comparative fish biomass from TNC/IUCN Ecological Surveys (2026)](fish_biomass.png){width="100%"}
+:::
+:::
+
+## Megafauna & Transboundary Challenges
+
+::: {.columns}
+::: {.column width="55%"}
+### Priority Marine Megafauna
+*   **Dolphins (*Tursiops aduncus*)**: Reside in Mnazi Bay & Ruvuma estuary. Vulnerable to seismic noise and dredging.
+*   **Humpback Whales**: Migratory transit (July–Nov). Major eco-tourism potential.
+*   **Sea Turtles (Green & Hawksbill)**: Nesting on remote beaches, foraging in seagrass.
+*   **Dugongs**: Critically rare; potential regional refuge near the Mozambique border.
+:::
+
+::: {.column width="45%"}
+::: {.highlight-box}
+[Transboundary Dimensions]{.box-title}
+The southern border at the Ruvuma River requires direct coordination with **Mozambique's INAMAR** to address:
+1. Shared fish stock management.
+2. Cross-border gear smuggling (e.g., beach seines).
+3. Joint marine patrols.
+:::
+:::
+:::
+
+
+## [Stop 2] Interactive Q&A: Balancing Ecology & Livelihoods {.qa-slide}
+
+::: {.question-prompt}
+### 💬 Facilitated Discussion (5-7 Minutes)
+
+1. **Managing Open-Access Depletion**:
+   *With open-access biomass dropping below the resilience threshold ($B < 2$), how do we enforce temporary or permanent closures without causing immediate food insecurity?*
+
+2. **Bilateral Transboundary Enforcement**:
+   *What are the practical barriers to establishing joint, community-led patrols with Mozambican fishers along the Ruvuma River estuary?*
+:::
+
+# Governance & Coordination {background-image="IUCN_logo.png" background-size="35%" background-position="center" background-repeat="no-repeat" background-opacity="0.08"}
+
+## Stakeholder Analysis: MCDA Methodology
+
+To establish a polycentric governance model, stakeholders were evaluated quantitatively using **Multi-Criteria Decision Analysis (MCDA)**.
+
+### The Influence Score Formula:
+$$\text{Score} = (LM \times 0.30) + (LL \times 0.20) + (RC \times 0.20) + (OC \times 0.10) + (RI \times 0.20)$$
+
+::: {.three-col}
+::: {.highlight-box}
+[LM (30%) & LL (20%)]{.box-title}
+*   **Legal Mandate (LM)**: Statutory authority to enforce.
+*   **Local Legitimacy (LL)**: Community trust & social license.
+:::
+
+::: {.highlight-box}
+[RC (20%) & OC (10%)]{.box-title}
+*   **Resource Control (RC)**: Financial & infrastructural capacity.
+*   **Operational Capacity (OC)**: Technical execution ability.
+:::
+
+::: {.highlight-box}
+[RI (20%)]{.box-title}
+*   **Risk/Impact (RI)**: Consequences of excluding the stakeholder from decisions.
+:::
+:::
+
+
+```{r}
+require(gt)
+
+tibble::tribble(
+  ~Criteria, ~Weight, ~Justification,
+  "Legal Mandate (LM)", 0.30, "Statutory authority to enforce regulations",
+  "Local Legitimacy (LL)", 0.20, "Community trust and social licence",
+  "Resource Control (RC)", 0.20, "Financial and infrastructural capacity",
+  "Risk/Impact (RI)", 0.20, "Consequences of exclusion or opposition",
+  "Operational Capacity (OC)", 0.10, "Technical ability to implement field activities"
+) |> 
+  gt::gt() |> 
+  gt::tab_options(
+    table.width = gt::pct(100),
+    table.font.size = '12pt',
+    column_labels.font.weight = "bold",
+    # column_labels.background.color = "#004763ff",
+    table.align = "left"
+  ) |> 
+  gt::cols_align(align = "center", columns = Weight) |> 
+  gt::fmt_number(columns = Weight, decimals = 2) |> 
+  gt::opt_row_striping() |>
+  gt::tab_options(table.font.size = px(30)) |>
+  gt::opt_interactive(use_search = TRUE, use_pagination = TRUE)
+
+```
+
+
+## Stakeholder Influence Score
+
+
+```{r}
+
+library(tibble)
+library(gt)
+
+sta = tribble(
+  ~Stakeholder, ~LM, ~LL, ~RC, ~OC, ~RI, ~Score,
+  "MLF", 5, 3, 4, 4, 5, 4.30,
+  "MTWARA DC", 5, 3, 4, 4, 5, 4.30,
+  "MIKINDANI MC", 5, 3, 4, 4, 5, 4.30,
+  "MPRU", 5, 3, 4, 4, 5, 4.30,
+  "MTWARA RO", 5, 4, 3, 4, 5, 4.30,
+  "TPDF", 5, 4, 4, 2, 5, 4.30,
+  "SIDO", 4, 5, 4, 4, 4, 4.20,
+  "PURA", 5, 4, 4, 3, 4, 4.20,
+  "TFS", 5, 3, 4, 4, 4, 4.10,
+  "MBREMP", 5, 3, 3, 4, 5, 4.10,
+  "Cashew Board (CBT)", 5, 4, 4, 2, 4, 4.10,
+  "TARI NALIENDELE", 5, 4, 4, 4, 3, 4.10,
+  "NEMC", 5, 3, 3, 4, 5, 4.10,
+  "RSCBWB", 5, 3, 3, 4, 5, 4.10,
+  "TPA", 5, 3, 4, 2, 4, 3.90,
+  "DSFA", 4, 3, 4, 4, 4, 3.80,
+  "TPDC", 5, 3, 4, 2, 3, 3.70,
+  "Religious\nFaith Leaders", 3, 5, 3, 2, 5, 3.70,
+  "MAMKU", 4, 4, 4, 3, 3, 3.70,
+  "TANECU", 4, 4, 4, 3, 3, 3.70,
+  "FETA", 4, 4, 3, 4, 3, 3.60,
+  "Police", 5, 3, 3, 2, 3, 3.50,
+  "District & Local Courts", 5, 3, 3, 2, 3, 3.50,
+  "Influential Fishers", 2, 5, 3, 3, 5, 3.50,
+  "BEI groups", 3, 5, 2, 2, 5, 3.50,
+  "TASAC", 4, 3, 3, 2, 4, 3.40,
+  "IUCN", 3, 4, 4, 3, 3, 3.40,
+  "TALIRI", 5, 3, 3, 3, 2, 3.40,
+  "TAFIRI", 5, 3, 1, 4, 3, 3.30,
+  "Media", 2, 4, 3, 2, 5, 3.20,
+  "UDSM", 1, 3, 3, 5, 5, 3.00,
+  "DANGOTE", 1, 3, 5, 2, 4, 2.90,
+  "WWF", 1, 4, 4, 4, 3, 2.90,
+  "EU", 1, 4, 5, 3, 2, 2.80,
+  "SUA", 1, 3, 3, 4, 4, 2.70,
+  "Fish Processors", 1, 5, 1, 2, 5, 2.70,
+  "CFMAs", 2, 3, 1, 2, 5, 2.60,
+  "TRADE AID", 1, 5, 2, 5, 2, 2.60,
+  "Youth Groups", 1, 5, 1, 1, 5, 2.60,
+  "Women's Groups", 1, 5, 1, 1, 5, 2.60,
+  "Pastoralist Groups", 1, 2, 4, 1, 5, 2.60,
+  "BMUs", 2, 3, 1, 1, 5, 2.50,
+  "LNG Investors", 1, 3, 3, 2, 4, 2.50,
+  "Fishers Cooperatives", 1, 3, 1, 3, 5, 2.40,
+  "VNRCs", 2, 3, 1, 1, 4, 2.30,
+  "VLCs", 2, 3, 1, 1, 4, 2.30,
+  "Salt Association", 1, 3, 1, 3, 4, 2.20,
+  "1 ACRE", 1, 3, 4, 3, 1, 2.20,
+  "MWANI", 1, 3, 3, 3, 2, 2.20,
+  "CRDB", 1, 4, 4, 1, 1, 2.20,
+  "AFO", 1, 3, 3, 4, 1, 2.10,
+  "ASUTA", 1, 3, 3, 4, 1, 2.10,
+  "WCS", 1, 3, 3, 4, 1, 2.10,
+  "MSOWAPU", 1, 4, 3, 2, 1, 2.10,
+  "Kilimo Trust", 1, 3, 3, 3, 1, 2.00,
+  "NMB", 1, 4, 3, 1, 1, 2.00,
+  "TADB", 1, 4, 3, 1, 1, 2.00,
+  "TNC", 1, 1, 4, 4, 1, 1.90,
+  "WFP", 1, 2, 3, 4, 1, 1.90,
+  "Kiwanda \ncha Korosho", 1, 2, 2, 1, 2, 1.60,
+  "National\nMuseum", 1, 1, 3, 2, 1, 1.50,
+  "TWCC", 1, 2, 2, 1, 1, 1.40,
+  "TNCC", 1, 2, 2, 1, 1, 1.40,
+  "LANGO", 1, 2, 2, 1, 1, 1.40,
+  "ECO2", 1, 2, 1, 2, 1, 1.30,
+  "Chimbende Enterprises", 1, 2, 1, 2, 1, 1.30,
+  "Ashraf Company", 1, 2, 1, 2, 1, 1.30,
+  "Alfa Crust", 1, 2, 1, 2, 1, 1.30,
+  "Kiwanda \ncha Nondo", 1, 1, 2, 1, 1, 1.20
+) 
+
+sta |> 
+  gt() |> 
+  tab_spanner(columns = 2:6, label = 'Parameter score')|> 
+  tab_spanner(columns = 7, label = 'Weighted')|> 
+  tab_options(
+    table.width = pct(100),
+    table.font.size = '12pt',
+    column_labels.font.weight = "bold",
+    # column_labels.background.color = "#004763ff",
+    latex.use_longtable = TRUE
+  ) |> 
+  cols_align(align = "center", columns = -Stakeholder) |> 
+  fmt_number(columns = Score, decimals = 2) |> 
+  tab_style(
+    style = cell_text(weight = "bold"),
+    locations = cells_body(columns = Score)
+  ) |> 
+  opt_row_striping() |> 
+  data_color(columns = 2:6, palette = 'Blues', direction = 'column', method = 'factor')|> 
+  data_color(columns = 7, palette = 'Reds', direction = 'column', method = 'factor')  |>
+  gt::tab_options(table.font.size = px(20)) |>
+  gt::opt_interactive(use_search = TRUE, use_pagination = FALSE)
+```
+
+
+## Four Tiers of Stakeholders & Engagement
+
+MCDA scores group stakeholders into four operational tiers to manage engagement efficiently:
+
+*   [Tier 1]{.tier-badge .tier-1} **Core Governance (Score 4.0 - 5.0)**:
+    *   *Examples*: MLF, Mtwara DC, MPRU, TFS, MBREMP, PURA, RSCBWB.
+    *   *Engagement*: Direct, mandatory executive decision-making.
+*   [Tier 2]{.tier-badge .tier-2} **Strategic Partners (Score 3.0 - 3.9)**:
+    *   *Examples*: TPA, DSFA, FETA, TAFIRI, Police, Influential Fishers.
+    *   *Engagement*: Collaborate closely on technical and field implementation.
+*   [Tier 3]{.tier-badge .tier-3} **Active Participants (Score 2.0 - 2.9)**:
+    *   *Examples*: CFMAs, BMUs, VLCs, Dangote, CRDB/NMB, WWF, Women Groups.
+    *   *Engagement*: Consult regularly to maintain social license and co-management.
+*   [Tier 4]{.tier-badge .tier-4} **Peripheral Observers (Score 1.0 - 1.9)**:
+    *   *Examples*: TNC, WFP, local cashew processors.
+    *   *Engagement*: Monitor and inform via newsletters and public forums.
+
+
+## tier Four Tiers of Stakeholders...
+
+```{r}
+require(ggplot2)
+require(tidyverse)
+require(ggrepel)
+```
+
+```{r}
+
+set.seed(125)
+    # Using Legal Mandate (LM) as a proxy for Power and the Weighted Score as Influence
+
+sta  |> 
+  mutate(
+    Stakeholder = str_wrap(Stakeholder, 15),
+    jitter = runif(n(), -.2, .2), 
+    LM = (LM - 1) / (5 - 1) * 4 + 1 + jitter,
+    Score = (Score - 1.2) / (4.3 - 1.2) * 4 + 1,
+    tier = case_when(
+      Score >= 4.0 ~ "Tier 1",
+      Score >= 3.0 ~ "Tier 2",
+      Score >= 2.0 ~ "Tier 3",
+      TRUE ~ "Tier 4"
+    )
+  ) |> 
+  ggplot(aes(x = LM, y = Score, shape = tier, colour = tier, label = Stakeholder)) +
+  geom_vline(xintercept = 3, linetype = "dashed", colour = "grey60") +
+  geom_hline(yintercept = 3, linetype = "dashed", colour = "grey60") +
+  geom_point(size = 3, alpha = 0.8) +
+  ggrepel::geom_label_repel(
+    size = 2.5, box.padding = 0.35,
+    max.overlaps = 15,
+    show.legend = FALSE
+  ) +
+  scale_colour_brewer(name = 'Tier',palette = "Set1") +
+  scale_shape_manual(name = 'Tier',
+    values = c("Tier 1" = 16, "Tier 2" = 17, "Tier 3" = 15, "Tier 4" = 19)
+  ) +
+  annotate("text", x = 1.5, y = 4.8, label = "Strategic Advocates", size = 3.5, colour = "grey35", fontface = "italic") +
+  annotate("text", x = 4.5, y = 4.8, label = "Key Players (Engine Room)", size = 3.5, colour = "grey35", fontface = "italic") +
+  annotate("text", x = 1.5, y = 1.2, label = "Peripheral Observers", size = 3.5, colour = "grey35", fontface = "italic") +
+  annotate("text", x = 4.5, y = 1.2, label = "Context Setters", size = 3.5, colour = "grey35", fontface = "italic") +
+  labs(
+    x = "Power (Legal Mandate Score)",
+    y = "Influence  (Overall Weighted Score)",
+    colour = "Stakeholder Tier"
+  ) +
+  coord_cartesian(xlim = c(1, 5.5), ylim = c(1, 5)) +
+  theme_minimal(base_size = 18) +
+  theme(legend.position = c(.75,.3))
+
+
+```
+
+# STRATEGIC FRAMEWORK {background-image="IUCN_logo.png" background-size="35%" background-position="center" background-repeat="no-repeat" background-opacity="0.08"}
+
+::: {.highlight-box}
+[Conceptual Process]{.box-title}
+$$\text{Estuary Health} \propto f(\text{Flows} + \text{Zoning} + \text{Coordinated Patrols})$$
+*Estuary and marine health is direct function of upstream river basin management, spatial zoning, and harmonized enforcement.*
+:::
+
+## Pillar I: Seascape Processes
+Focuses on operational routines, coordinated governance, and joint planning across sectors.
+
+::: {.columns}
+::: {.column width="50%"}
+
+1.  **Enabling Governance**: The Multi-Stakeholder Forum (M-SSF) acts as a coordination layer under the Regional Commissioner to align district and sector plans.
+2.  **Multi-Level Engagement**: Vertical integration from village committees (BMUs, VLCs) to national regulatory ministries.
+3.  **Ecosystem-Based Management (EBM)**: Managing the landscape from coral reefs to terrestrial catchments as one interconnected system.
+4.  **Transboundary Dialogues**: Institutionalizing bilateral governance pathways with Mozambique.
+:::
+
+::: {.column width="50%"}
+![](IMG_2543.JPG)
+:::
+:::
+
+## Pillar II: Seascape Durability & Financing
+
+Focus on securing long-term management and financial self-sufficiency.
+
+::: {.highlight-box}
+[The Financial Transition Formula:]{.box-title}
+$$F_{\text{total}}(t) = F_{\text{donor}}(t) + F_{\text{district}}(t) + F_{\text{private}}(t) + F_{\text{conservation\_fund}}(t)$$
+:::
+
+::: {.columns}
+::: {.column width="65%"}
+*   **Years 1–2 (Donor Phase)**: $F_{\text{donor}} \approx 100\%$
+    *   *Source*: IUCN *Pamoja Tuhifadhi Bahari Yetu* project budget.
+*   **Years 2–4 (Co-financing Phase)**: $F_{\text{district}} + F_{\text{private}} \ge 40\%$
+    *   *Source*: District Council budget lines and private sector membership fees.
+*   **Year 4+ (Self-Sustaining Phase)**: $F_{\text{conservation\_fund}} \ge 60\%$
+    *   *Source*: Independent **Mtwara Seascape Conservation Fund** (Trust Fund).
+:::
+
+::: {.column width="35%"}
+::: {.highlight-box}
+[Durability Drivers]{.box-title}
+*   Operational Secretariat
+*   Polycentric local co-management
+*   Gender-equitable & climate-smart livelihoods
+:::
+:::
+:::
+
+## Pillar III: Strategic Action Program & KPIs
+
+Progress is tracked through a structured logical framework aligned to key outcomes:
+
+| Level | Key Performance Indicators (KPIs) | Sources of Verification | Critical Assumptions |
+|:------|:----------------------------------|:------------------------|:---------------------|
+| **Goal** | • % increase in live coral cover & fish biomass<br>• % reduction in illegal fishing | • Ecological survey reports<br>• Patrol & arrest logs | Political stability remains; Blue Economy Policy supported. |
+| **Outcomes** | • M-SSF formally established with signed MoU<br>• Adopted MBREMP GMP<br>• % increase in household income | • Signed MoU & Charter<br>• Government Gazette<br>• Livelihood survey data | Member institutions commit staff time & financial quotas. |
+| **Outputs** | • Plenary (2/yr) & Steering Comm (4/yr) held<br>• Hectares of mangroves restored<br>• Blue economy training completed | • Meeting minutes<br>• Restoration maps & audits<br>• Bank disbursement logs | Financial partners (CRDB/NMB) maintain credit programs. |
+
+<!-- ## [Stop 3] Final Discussion & Way Forward {.qa-slide}
+
+::: {.question-prompt}
+### 💬 Plenary Wrap-Up & Next Steps (10-15 Minutes)
+
+1. **Financing Commitments**:
+   *Are the proposed institutional contributions (Years 2-4) realistic for local District Councils, and how do we incentivize gas/industrial private sector buy-in?*
+
+2. **Formalization Pathway**:
+   *What are the immediate legal and administrative steps required to secure signatures for the Memorandum of Understanding (MoU) by the Regional Commissioner?*
+
+3. **Inaugural Meeting**:
+   *Setting the agenda and date for the first official M-SSF Plenary session.*
+::: -->
+
+## Strategic Summary
+
+::: {.columns}
+::: {.column width="60%"}
+The **Mtwara Seascape Strategic Management Framework (MSSF)** delivers a structured governance path for Tanzania’s key southern marine corridor:
+
+*   **Integrated Governance**: Overcomes departmental fragmentation through the **Multi-Stakeholder Forum (M-SSF)** under the Regional Commissioner.
+*   **Targeted Conservation**: Prioritizes protecting benthic habitats ($98.98\text{ km}^2$ mangroves, $45.40\text{ km}^2$ reefs) and restoring fish biomass above the $2\text{ individuals}/100\text{ m}^2$ threshold.
+*   **Inclusive Engagement**: Uses MCDA-driven tiers to align statutory power with local community legitimacy (BMUs, CFMAs, VLCs).
+*   **Financing Transition**: Phased shift to an independent Conservation Fund to secure long-term operations.
+:::
+
+::: {.column width="40%"}
+::: {.highlight-box}
+[Key Takeaway]{.box-title}
+By bridging statutory authority with community legitimacy, the M-SSF ensures healthy ecosystems and resilient livelihoods reinforce each other for generations.
+:::
+:::
+:::
+
+# Thank you {.center background-image="IUCN_logo.png" background-size="35%" background-position="bottom" background-repeat="no-repeat" background-opacity="0.08"}
+
+::: {style="text-align: center; margin-top: 30px;"}
+### Scan to Access the Interactive Dashboard
+
+<div style="margin: 20px auto; width: 180px; height: 180px; padding: 10px; background: white; border: 4px solid #004763; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15); display: inline-block;">
+  <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https://rugo.shinyapps.io/mssf/" alt="QR Code to Mtwara Seascape Dashboard" style="width: 100%; height: 100%; display: block;" />
+</div>
+
+<p style="font-size: 0.8em; font-weight: bold; color: #004763; margin-top: 10px;">
+  <a href="https://rugo.shinyapps.io/mssf/" target="_blank" style="color: #004763; text-decoration: underline;">rugo.shinyapps.io/mssf</a>
+</p>
+:::
